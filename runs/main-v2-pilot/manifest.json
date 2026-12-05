@@ -1,0 +1,146 @@
+{
+  "jobs": [
+    [
+      "id",
+      "concat",
+      "none",
+      20,
+      0,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "concat",
+      "none",
+      20,
+      1,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "concat",
+      "none",
+      20,
+      2,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "film",
+      "none",
+      20,
+      0,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "film",
+      "none",
+      20,
+      1,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "film",
+      "none",
+      20,
+      2,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "concat",
+      "joint",
+      20,
+      0,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "concat",
+      "joint",
+      20,
+      1,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "concat",
+      "joint",
+      20,
+      2,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "film",
+      "joint",
+      20,
+      0,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "film",
+      "joint",
+      20,
+      1,
+      "random",
+      false,
+      128
+    ],
+    [
+      "id",
+      "film",
+      "joint",
+      20,
+      2,
+      "random",
+      false,
+      128
+    ]
+  ],
+  "data_hashes": {
+    "demos_s6n3_pool4700.npz": "43c2bae6db44872cee5ee34c525516c25f5b831b8b3d8b3d840ed18376d41000",
+    "splits.json": "9c23be28437bc2f2e97dd9db97275a05f8f8aadae957c3d49b967e5dc2070ca5",
+    "test_expert_s6n3_300.npz": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d",
+    "data_manifest.json": "4b1378ca0e984cdbf8f48b6ad94e904c14a3db5ea95f2f4be1fb1e9e9828b4fd"
+  },
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "expert_budget": 5000,
+  "new_expert_calls": 0,
+  "training": {
+    "epochs_max": 30,
+    "patience": 5,
+    "lr": 0.002,
+    "batch": 64,
+    "checkpoint": "val action accuracy only",
+    "common_init": "shared",
+    "p_space": 0.5,
+    "p_semantic": 0.5
+  },
+  "status": "offline; no simulator validation; do not substitute action accuracy for success rate"
+}

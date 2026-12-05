@@ -1,0 +1,19 @@
+{
+  "conditions": 12,
+  "records": [
+    "preserve-concat-joint-f100-s0-random-std-h128",
+    "preserve-concat-joint-f100-s1-random-std-h128",
+    "preserve-concat-joint-f100-s2-random-std-h128",
+    "preserve-concat-none-f100-s0-random-std-h128",
+    "preserve-concat-none-f100-s1-random-std-h128",
+    "preserve-concat-none-f100-s2-random-std-h128",
+    "preserve-film-joint-f100-s0-random-std-h128",
+    "preserve-film-joint-f100-s1-random-std-h128",
+    "preserve-film-joint-f100-s2-random-std-h128",
+    "preserve-film-none-f100-s0-random-std-h128",
+    "preserve-film-none-f100-s1-random-std-h128",
+    "preserve-film-none-f100-s2-random-std-h128"
+  ],
+  "new_expert_calls": 0,
+  "status": "offline complete"
+}

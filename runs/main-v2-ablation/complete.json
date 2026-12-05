@@ -1,0 +1,19 @@
+{
+  "conditions": 12,
+  "records": [
+    "id-film-color-f20-s0-random-std-h128",
+    "id-film-color-f20-s1-random-std-h128",
+    "id-film-color-f20-s2-random-std-h128",
+    "id-film-semantic-f20-s0-random-std-h128",
+    "id-film-semantic-f20-s1-random-std-h128",
+    "id-film-semantic-f20-s2-random-std-h128",
+    "id-film-space-f20-s0-random-std-h128",
+    "id-film-space-f20-s1-random-std-h128",
+    "id-film-space-f20-s2-random-std-h128",
+    "id-film-type-f20-s0-random-std-h128",
+    "id-film-type-f20-s1-random-std-h128",
+    "id-film-type-f20-s2-random-std-h128"
+  ],
+  "new_expert_calls": 0,
+  "status": "offline complete"
+}

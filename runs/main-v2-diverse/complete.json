@@ -1,0 +1,19 @@
+{
+  "conditions": 12,
+  "records": [
+    "id-film-joint-f20-s0-diverse-std-h128",
+    "id-film-joint-f20-s1-diverse-std-h128",
+    "id-film-joint-f20-s2-diverse-std-h128",
+    "id-film-joint-f35-s0-diverse-std-h128",
+    "id-film-joint-f35-s1-diverse-std-h128",
+    "id-film-joint-f35-s2-diverse-std-h128",
+    "id-film-none-f20-s0-diverse-std-h128",
+    "id-film-none-f20-s1-diverse-std-h128",
+    "id-film-none-f20-s2-diverse-std-h128",
+    "id-film-none-f35-s0-diverse-std-h128",
+    "id-film-none-f35-s1-diverse-std-h128",
+    "id-film-none-f35-s2-diverse-std-h128"
+  ],
+  "new_expert_calls": 0,
+  "status": "offline complete"
+}
