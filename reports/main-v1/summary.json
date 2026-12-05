@@ -1,0 +1,871 @@
+{
+  "run_id": "main-v1",
+  "provenance": {
+    "commit": "e75b3282566ac6c6b3e934ec27bad81df703caae",
+    "dirty_tracked": false,
+    "train_device": "cuda",
+    "eval_device": "cpu",
+    "versions": {
+      "python": "3.11.18",
+      "python_full": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "executable": "/home/edrid/.local/share/miniconda3/envs/babyai-bc/bin/python",
+      "conda_prefix": null,
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "numpy": "2.4.6",
+      "gymnasium": "1.4.0",
+      "minigrid": "3.3.0",
+      "matplotlib": "3.11.2",
+      "pandas": "3.1.2",
+      "PyYAML": "6.0.4",
+      "imageio": "2.38.2",
+      "pygame-ce": "2.5.8",
+      "torch_cuda_build": "12.1",
+      "cudnn": 90100
+    },
+    "hardware": {
+      "os": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+      "kernel": "6.12.118+deb13-amd64",
+      "arch": "x86_64",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+      "logical_cores": 20,
+      "ram_gb": 15.35,
+      "free_disk_gb_home": 1747.7,
+      "gpu": {
+        "available": true,
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "total_memory_gb": 7.75,
+        "capability": "8.9",
+        "driver": "550.163.01",
+        "cuda": "12.1",
+        "cudnn": 90100
+      }
+    },
+    "data": {
+      "dir": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1",
+      "demos": {
+        "path": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1/demos_s6n3_pool4700.npz",
+        "sha256": "43c2bae6db44872cee5ee34c525516c25f5b831b8b3d8b3d840ed18376d41000",
+        "bytes": 221721,
+        "episodes": 4700,
+        "transitions": 17327
+      },
+      "test_expert": {
+        "path": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1/test_expert_s6n3_300.npz",
+        "sha256": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d",
+        "bytes": 16419,
+        "episodes": 300,
+        "transitions": 1099
+      },
+      "splits": {
+        "path": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1/splits.json",
+        "sha256": "9c23be28437bc2f2e97dd9db97275a05f8f8aadae957c3d49b967e5dc2070ca5",
+        "bytes": 95453,
+        "train": 4200,
+        "validation": 500,
+        "test_expert": 300
+      },
+      "data_manifest": {
+        "path": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1/data_manifest.json",
+        "sha256": "4b1378ca0e984cdbf8f48b6ad94e904c14a3db5ea95f2f4be1fb1e9e9828b4fd",
+        "bytes": 4654
+      }
+    },
+    "budget": {
+      "expert_episodes_total": 5000,
+      "train": 4200,
+      "validation": 500,
+      "test_expert": 300,
+      "test_closed_loop": 300,
+      "holdout": "subset of the training split; no extra expert episodes",
+      "note": "4,700 pool episodes are split by environment seed into 4,200 train + 500 validation; the 300 test-expert episodes are generated on the 300 closed-loop test seeds and are used only for off-policy action accuracy (never training or selection)."
+    }
+  },
+  "primary_s6n3": {
+    "main": {
+      "1.00": {
+        "concat": [
+          0.8577777777777778,
+          0.07026405223894387
+        ],
+        "film": [
+          0.9333333333333332,
+          1.3597399555105182e-16
+        ]
+      },
+      "0.50": {
+        "concat": [
+          0.8155555555555556,
+          0.022689530951846816
+        ],
+        "film": [
+          0.8144444444444444,
+          0.04337604732431808
+        ]
+      },
+      "0.20": {
+        "concat": [
+          0.7855555555555555,
+          0.01710533813148961
+        ],
+        "film": [
+          0.7477777777777778,
+          0.037168285963728336
+        ]
+      }
+    },
+    "paired_per_seed": [
+      {
+        "frac": 1.0,
+        "model_seed": 0,
+        "n": 300,
+        "concat": 0.78,
+        "film": 0.9333333333333333,
+        "delta_pp": 15.333333333333332,
+        "discordant_win": 59,
+        "discordant_loss": 13,
+        "mcnemar_p": 3.808597848374418e-08,
+        "bootstrap_ci_pp": [
+          10.333333333333334,
+          20.666666666666668
+        ]
+      },
+      {
+        "frac": 1.0,
+        "model_seed": 1,
+        "n": 300,
+        "concat": 0.8766666666666667,
+        "film": 0.9333333333333333,
+        "delta_pp": 5.666666666666666,
+        "discordant_win": 31,
+        "discordant_loss": 14,
+        "mcnemar_p": 0.016094360031274846,
+        "bootstrap_ci_pp": [
+          1.3333333333333335,
+          10.0
+        ]
+      },
+      {
+        "frac": 1.0,
+        "model_seed": 2,
+        "n": 300,
+        "concat": 0.9166666666666666,
+        "film": 0.9333333333333333,
+        "delta_pp": 1.6666666666666667,
+        "discordant_win": 22,
+        "discordant_loss": 17,
+        "mcnemar_p": 0.5223973804968409,
+        "bootstrap_ci_pp": [
+          -2.3333333333333335,
+          5.666666666666666
+        ]
+      },
+      {
+        "frac": 0.5,
+        "model_seed": 0,
+        "n": 300,
+        "concat": 0.8333333333333334,
+        "film": 0.8166666666666667,
+        "delta_pp": -1.6666666666666667,
+        "discordant_win": 22,
+        "discordant_loss": 27,
+        "mcnemar_p": 0.5681724128491652,
+        "bootstrap_ci_pp": [
+          -6.333333333333334,
+          3.0
+        ]
+      },
+      {
+        "frac": 0.5,
+        "model_seed": 1,
+        "n": 300,
+        "concat": 0.79,
+        "film": 0.77,
+        "delta_pp": -2.0,
+        "discordant_win": 17,
+        "discordant_loss": 23,
+        "mcnemar_p": 0.42959050784338615,
+        "bootstrap_ci_pp": [
+          -6.0,
+          2.0
+        ]
+      },
+      {
+        "frac": 0.5,
+        "model_seed": 2,
+        "n": 300,
+        "concat": 0.8233333333333334,
+        "film": 0.8566666666666667,
+        "delta_pp": 3.3333333333333335,
+        "discordant_win": 37,
+        "discordant_loss": 27,
+        "mcnemar_p": 0.2604354765766535,
+        "bootstrap_ci_pp": [
+          -1.6666666666666667,
+          8.666666666666668
+        ]
+      },
+      {
+        "frac": 0.2,
+        "model_seed": 0,
+        "n": 300,
+        "concat": 0.79,
+        "film": 0.72,
+        "delta_pp": -7.000000000000001,
+        "discordant_win": 30,
+        "discordant_loss": 51,
+        "mcnemar_p": 0.02565435797169625,
+        "bootstrap_ci_pp": [
+          -12.666666666666668,
+          -1.3333333333333335
+        ]
+      },
+      {
+        "frac": 0.2,
+        "model_seed": 1,
+        "n": 300,
+        "concat": 0.7666666666666667,
+        "film": 0.79,
+        "delta_pp": 2.3333333333333335,
+        "discordant_win": 41,
+        "discordant_loss": 34,
+        "mcnemar_p": 0.48868297090314333,
+        "bootstrap_ci_pp": [
+          -3.3333333333333335,
+          8.0
+        ]
+      },
+      {
+        "frac": 0.2,
+        "model_seed": 2,
+        "n": 300,
+        "concat": 0.8,
+        "film": 0.7333333333333333,
+        "delta_pp": -6.666666666666667,
+        "discordant_win": 29,
+        "discordant_loss": 49,
+        "mcnemar_p": 0.030786495821399938,
+        "bootstrap_ci_pp": [
+          -12.333333333333334,
+          -1.0
+        ]
+      }
+    ],
+    "seed_level": [
+      {
+        "frac": 1.0,
+        "mean_delta_pp": 7.555555555555556,
+        "sd_seed": 7.02640522389439,
+        "seed_t_ci95_pp": [
+          -9.900411409325315,
+          25.01152252043643
+        ],
+        "seed_t_p": 0.20357451521685255
+      },
+      {
+        "frac": 0.5,
+        "mean_delta_pp": -0.11111111111111116,
+        "sd_seed": 2.987628813277501,
+        "seed_t_ci95_pp": [
+          -7.5333915242229885,
+          7.311169302000765
+        ],
+        "seed_t_p": 0.954498424480671
+      },
+      {
+        "frac": 0.2,
+        "mean_delta_pp": -3.7777777777777786,
+        "sd_seed": 5.295001136641714,
+        "seed_t_ci95_pp": [
+          -16.93235141465029,
+          9.376795859094733
+        ],
+        "seed_t_p": 0.34200395024124397
+      }
+    ]
+  },
+  "s7n4": {
+    "main": {
+      "1.00": {
+        "concat": [
+          0.7144444444444445,
+          0.04857220665420977
+        ],
+        "film": [
+          0.8522222222222222,
+          0.036565517048676284
+        ]
+      },
+      "0.50": {
+        "concat": [
+          0.6422222222222221,
+          0.02168802366215904
+        ],
+        "film": [
+          0.6266666666666667,
+          0.06064468466220086
+        ]
+      },
+      "0.20": {
+        "concat": [
+          0.6322222222222221,
+          0.04167777629669125
+        ],
+        "film": [
+          0.5344444444444445,
+          0.0749320680003883
+        ]
+      }
+    },
+    "paired_per_seed": [
+      {
+        "frac": 1.0,
+        "model_seed": 0,
+        "n": 300,
+        "concat": 0.6633333333333333,
+        "film": 0.8233333333333334,
+        "delta_pp": 16.0,
+        "discordant_win": 73,
+        "discordant_loss": 25,
+        "mcnemar_p": 1.2796062450772916e-06,
+        "bootstrap_ci_pp": [
+          9.666666666666666,
+          22.333333333333332
+        ]
+      },
+      {
+        "frac": 1.0,
+        "model_seed": 1,
+        "n": 300,
+        "concat": 0.72,
+        "film": 0.8933333333333333,
+        "delta_pp": 17.333333333333336,
+        "discordant_win": 69,
+        "discordant_loss": 17,
+        "mcnemar_p": 1.3495452365145843e-08,
+        "bootstrap_ci_pp": [
+          11.666666666666666,
+          23.0
+        ]
+      },
+      {
+        "frac": 1.0,
+        "model_seed": 2,
+        "n": 300,
+        "concat": 0.76,
+        "film": 0.84,
+        "delta_pp": 8.0,
+        "discordant_win": 47,
+        "discordant_loss": 23,
+        "mcnemar_p": 0.005582667351023375,
+        "bootstrap_ci_pp": [
+          2.666666666666667,
+          13.333333333333334
+        ]
+      }
+    ],
+    "seed_level": [
+      {
+        "frac": 1.0,
+        "mean_delta_pp": 13.777777777777779,
+        "sd_seed": 5.047918529600244,
+        "seed_t_ci95_pp": [
+          1.23704090219044,
+          26.318514653365117
+        ],
+        "seed_t_p": 0.04194960781610979
+      }
+    ]
+  },
+  "secondary": {
+    "concat": {
+      "success": 0.8577777777777778,
+      "mean_return": 0.7535833333333333,
+      "median_success_steps": 4.0,
+      "mean_steps": 9.287777777777778,
+      "timeouts": 128,
+      "n_episodes": 900,
+      "val_action_accuracy": 0.872053872053872,
+      "test_expert_action_accuracy": 0.8610858356081286
+    },
+    "film": {
+      "success": 0.9333333333333332,
+      "mean_return": 0.8416388888888889,
+      "median_success_steps": 4.0,
+      "mean_steps": 6.067777777777778,
+      "timeouts": 60,
+      "n_episodes": 900,
+      "val_action_accuracy": 0.9517986886407939,
+      "test_expert_action_accuracy": 0.9475280558083106
+    }
+  },
+  "holdout": [
+    {
+      "variant": "concat",
+      "model_seed": 0,
+      "n_train_episodes": 3505,
+      "n_val_episodes": 406,
+      "all": 0.8733333333333333,
+      "seen": 0.8825757575757576,
+      "seen_n": 264,
+      "held_out": 0.8055555555555556,
+      "held_out_n": 36
+    },
+    {
+      "variant": "concat",
+      "model_seed": 1,
+      "n_train_episodes": 3505,
+      "n_val_episodes": 406,
+      "all": 0.8533333333333334,
+      "seen": 0.8522727272727273,
+      "seen_n": 264,
+      "held_out": 0.8611111111111112,
+      "held_out_n": 36
+    },
+    {
+      "variant": "concat",
+      "model_seed": 2,
+      "n_train_episodes": 3505,
+      "n_val_episodes": 406,
+      "all": 0.8133333333333334,
+      "seen": 0.803030303030303,
+      "seen_n": 264,
+      "held_out": 0.8888888888888888,
+      "held_out_n": 36
+    },
+    {
+      "variant": "film",
+      "model_seed": 0,
+      "n_train_episodes": 3505,
+      "n_val_episodes": 406,
+      "all": 0.8866666666666667,
+      "seen": 0.8939393939393939,
+      "seen_n": 264,
+      "held_out": 0.8333333333333334,
+      "held_out_n": 36
+    },
+    {
+      "variant": "film",
+      "model_seed": 1,
+      "n_train_episodes": 3505,
+      "n_val_episodes": 406,
+      "all": 0.8966666666666666,
+      "seen": 0.8977272727272727,
+      "seen_n": 264,
+      "held_out": 0.8888888888888888,
+      "held_out_n": 36
+    },
+    {
+      "variant": "film",
+      "model_seed": 2,
+      "n_train_episodes": 3505,
+      "n_val_episodes": 406,
+      "all": 0.8966666666666666,
+      "seen": 0.9015151515151515,
+      "seen_n": 264,
+      "held_out": 0.8611111111111112,
+      "held_out_n": 36
+    }
+  ],
+  "holdout_summary": {
+    "concat": {
+      "held_mean": 0.8518518518518517,
+      "held_sd": 0.04243125643477627,
+      "seen_mean": 0.845959595959596,
+      "seen_sd": 0.040146750241375394,
+      "n_held": 36
+    },
+    "film": {
+      "held_mean": 0.8611111111111112,
+      "held_sd": 0.027777777777777735,
+      "seen_mean": 0.8977272727272726,
+      "seen_sd": 0.0037878787878787845,
+      "n_held": 36
+    }
+  },
+  "failures": {
+    "concat": {
+      "n_episodes": 900,
+      "n_failures": 128,
+      "timeouts": 128,
+      "alternating": 73,
+      "categories": {
+        "positioning": 51,
+        "colour confusion": 23,
+        "shape confusion": 7,
+        "wrong attribute": 42,
+        "exploration": 5
+      }
+    },
+    "film": {
+      "n_episodes": 900,
+      "n_failures": 60,
+      "timeouts": 60,
+      "alternating": 49,
+      "categories": {
+        "colour confusion": 12,
+        "positioning": 23,
+        "exploration": 17,
+        "shape confusion": 2,
+        "wrong attribute": 6
+      }
+    }
+  },
+  "data_efficiency": {
+    "concat": [
+      {
+        "frac": 0.2,
+        "mean": 0.7855555555555555,
+        "sd": 0.01710533813148961
+      },
+      {
+        "frac": 0.5,
+        "mean": 0.8155555555555556,
+        "sd": 0.022689530951846816
+      },
+      {
+        "frac": 1.0,
+        "mean": 0.8577777777777778,
+        "sd": 0.07026405223894387
+      }
+    ],
+    "film": [
+      {
+        "frac": 0.2,
+        "mean": 0.7477777777777778,
+        "sd": 0.037168285963728336
+      },
+      {
+        "frac": 0.5,
+        "mean": 0.8144444444444444,
+        "sd": 0.04337604732431808
+      },
+      {
+        "frac": 1.0,
+        "mean": 0.9333333333333332,
+        "sd": 1.3597399555105182e-16
+      }
+    ]
+  },
+  "headline": "At 100% demos, FiLM reaches 93.3 \u00b1 0.0% vs concat 85.8 \u00b1 7.0% (\u0394 = +7.6 pp; per-seed \u0394 = +15.3, +5.7, +1.7; seed-level t p = 0.204). On S7N4 zero-shot the same models give FiLM 85.2% vs concat 71.4% (\u0394 = +13.8 pp; seed-level p = 0.042).",
+  "recon": {
+    "created_utc": "2026-12-05T09:03:28Z",
+    "command": "src/recon.py",
+    "git": {
+      "commit": "e75b3282566ac6c6b3e934ec27bad81df703caae",
+      "commit_short": "e75b3282566a",
+      "dirty_tracked": false,
+      "status_tracked": ""
+    },
+    "versions": {
+      "python": "3.11.18",
+      "python_full": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "executable": "/home/edrid/.local/share/miniconda3/envs/babyai-bc/bin/python",
+      "conda_prefix": null,
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "numpy": "2.4.6",
+      "gymnasium": "1.4.0",
+      "minigrid": "3.3.0",
+      "matplotlib": "3.11.2",
+      "pandas": "3.1.2",
+      "PyYAML": "6.0.4",
+      "imageio": "2.38.2",
+      "pygame-ce": "2.5.8",
+      "torch_cuda_build": "12.1",
+      "cudnn": 90100
+    },
+    "hardware": {
+      "os": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+      "kernel": "6.12.118+deb13-amd64",
+      "arch": "x86_64",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+      "logical_cores": 20,
+      "ram_gb": 15.35,
+      "free_disk_gb_home": 1747.7,
+      "gpu": {
+        "available": true,
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "total_memory_gb": 7.75,
+        "capability": "8.9",
+        "driver": "550.163.01",
+        "cuda": "12.1",
+        "cudnn": 90100
+      }
+    },
+    "envs": {
+      "BabyAI-GoToLocalS6N3-v0": {
+        "env_id": "BabyAI-GoToLocalS6N3-v0",
+        "width": 6,
+        "height": 6,
+        "max_steps": 36,
+        "agent_view_size": 7,
+        "image_shape": [
+          7,
+          7,
+          3
+        ],
+        "actions": [
+          "left",
+          "right",
+          "forward",
+          "pickup",
+          "drop",
+          "toggle",
+          "done"
+        ],
+        "deterministic_reset_seed7": true,
+        "n_missions": 36,
+        "missions": [
+          "go to a blue ball",
+          "go to a blue box",
+          "go to a blue key",
+          "go to a green ball",
+          "go to a green box",
+          "go to a green key",
+          "go to a grey ball",
+          "go to a grey box",
+          "go to a grey key",
+          "go to a purple ball",
+          "go to a purple box",
+          "go to a purple key",
+          "go to a red ball",
+          "go to a red box",
+          "go to a red key",
+          "go to a yellow ball",
+          "go to a yellow box",
+          "go to a yellow key",
+          "go to the blue ball",
+          "go to the blue box",
+          "go to the blue key",
+          "go to the green ball",
+          "go to the green box",
+          "go to the green key",
+          "go to the grey ball",
+          "go to the grey box",
+          "go to the grey key",
+          "go to the purple ball",
+          "go to the purple box",
+          "go to the purple key",
+          "go to the red ball",
+          "go to the red box",
+          "go to the red key",
+          "go to the yellow ball",
+          "go to the yellow box",
+          "go to the yellow key"
+        ],
+        "vocab": {
+          "a": 219,
+          "ball": 696,
+          "blue": 323,
+          "box": 635,
+          "go": 2000,
+          "green": 310,
+          "grey": 339,
+          "key": 669,
+          "purple": 340,
+          "red": 325,
+          "the": 1781,
+          "to": 2000,
+          "yellow": 363
+        },
+        "vocab_size": 13,
+        "n_combos": 18,
+        "combos": {
+          "blue_ball": 110,
+          "blue_box": 98,
+          "blue_key": 115,
+          "green_ball": 114,
+          "green_box": 107,
+          "green_key": 89,
+          "grey_ball": 122,
+          "grey_box": 107,
+          "grey_key": 110,
+          "purple_ball": 114,
+          "purple_box": 111,
+          "purple_key": 115,
+          "red_ball": 116,
+          "red_box": 90,
+          "red_key": 119,
+          "yellow_ball": 120,
+          "yellow_box": 122,
+          "yellow_key": 121
+        },
+        "article_counts": {
+          "the": 1781,
+          "a": 219
+        }
+      },
+      "BabyAI-GoToLocalS7N4-v0": {
+        "env_id": "BabyAI-GoToLocalS7N4-v0",
+        "width": 7,
+        "height": 7,
+        "max_steps": 49,
+        "agent_view_size": 7,
+        "image_shape": [
+          7,
+          7,
+          3
+        ],
+        "actions": [
+          "left",
+          "right",
+          "forward",
+          "pickup",
+          "drop",
+          "toggle",
+          "done"
+        ],
+        "deterministic_reset_seed7": true,
+        "n_missions": 36,
+        "missions": [
+          "go to a blue ball",
+          "go to a blue box",
+          "go to a blue key",
+          "go to a green ball",
+          "go to a green box",
+          "go to a green key",
+          "go to a grey ball",
+          "go to a grey box",
+          "go to a grey key",
+          "go to a purple ball",
+          "go to a purple box",
+          "go to a purple key",
+          "go to a red ball",
+          "go to a red box",
+          "go to a red key",
+          "go to a yellow ball",
+          "go to a yellow box",
+          "go to a yellow key",
+          "go to the blue ball",
+          "go to the blue box",
+          "go to the blue key",
+          "go to the green ball",
+          "go to the green box",
+          "go to the green key",
+          "go to the grey ball",
+          "go to the grey box",
+          "go to the grey key",
+          "go to the purple ball",
+          "go to the purple box",
+          "go to the purple key",
+          "go to the red ball",
+          "go to the red box",
+          "go to the red key",
+          "go to the yellow ball",
+          "go to the yellow box",
+          "go to the yellow key"
+        ],
+        "vocab": {
+          "a": 350,
+          "ball": 667,
+          "blue": 337,
+          "box": 666,
+          "go": 2000,
+          "green": 331,
+          "grey": 346,
+          "key": 667,
+          "purple": 325,
+          "red": 341,
+          "the": 1650,
+          "to": 2000,
+          "yellow": 320
+        },
+        "vocab_size": 13,
+        "n_combos": 18,
+        "combos": {
+          "blue_ball": 111,
+          "blue_box": 119,
+          "blue_key": 107,
+          "green_ball": 97,
+          "green_box": 111,
+          "green_key": 123,
+          "grey_ball": 110,
+          "grey_box": 125,
+          "grey_key": 111,
+          "purple_ball": 120,
+          "purple_box": 106,
+          "purple_key": 99,
+          "red_ball": 121,
+          "red_box": 100,
+          "red_key": 120,
+          "yellow_ball": 108,
+          "yellow_box": 105,
+          "yellow_key": 107
+        },
+        "article_counts": {
+          "the": 1650,
+          "a": 350
+        }
+      }
+    },
+    "target_visible_at_t0": {
+      "env_id": "BabyAI-GoToLocalS6N3-v0",
+      "n_seeds": 2000,
+      "visible": 1170,
+      "rate": 0.585
+    },
+    "expert_sample": {
+      "BabyAI-GoToLocalS6N3-v0": {
+        "env_id": "BabyAI-GoToLocalS6N3-v0",
+        "n_episodes": 100,
+        "success_rate": 1.0,
+        "mean_steps_success": 3.87,
+        "median_steps_success": 4.0,
+        "seconds": 0.134,
+        "episodes_per_second": 748.9
+      },
+      "BabyAI-GoToLocalS7N4-v0": {
+        "env_id": "BabyAI-GoToLocalS7N4-v0",
+        "n_episodes": 100,
+        "success_rate": 1.0,
+        "mean_steps_success": 4.26,
+        "median_steps_success": 4.0,
+        "seconds": 0.157,
+        "episodes_per_second": 636.5
+      }
+    }
+  },
+  "floors": {
+    "created_utc": "2026-12-05T09:03:36Z",
+    "command": "src/floor_baselines.py",
+    "git": {
+      "commit": "e75b3282566ac6c6b3e934ec27bad81df703caae",
+      "commit_short": "e75b3282566a",
+      "dirty_tracked": false,
+      "status_tracked": ""
+    },
+    "env_id": "BabyAI-GoToLocalS6N3-v0",
+    "n_seeds": 300,
+    "seeds_sha256": "e6aa62b16fe79d7919b240e0cdef87f710d74b6d762a9ae2eda3558c7768b2cf",
+    "rng_seed": 0,
+    "policies": {
+      "always_forward": {
+        "success": 0.03666666666666667,
+        "mean_steps": 34.733333333333334,
+        "n": 300
+      },
+      "always_left": {
+        "success": 0.0,
+        "mean_steps": 36.0,
+        "n": 300
+      },
+      "always_right": {
+        "success": 0.0,
+        "mean_steps": 36.0,
+        "n": 300
+      },
+      "random7": {
+        "success": 0.3333333333333333,
+        "mean_steps": 30.123333333333335,
+        "n": 300
+      },
+      "random3": {
+        "success": 0.48333333333333334,
+        "mean_steps": 25.43,
+        "n": 300
+      }
+    },
+    "note": "random7/random3 use one shared np.random.default_rng(0) stream in this order."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "run_id": "pilot-v1",
+  "status": "historical; post-hoc provenance (no commit existed at run time)",
+  "archived_utc": "2026-12-05T09:25:00Z",
+  "device_recorded": "cpu",
+  "expert_episodes": {
+    "demonstrations": 5000,
+    "test_expert": 300,
+    "total": 5300
+  },
+  "budget_cap": 5000,
+  "budget_compliant": false,
+  "why_not_compliant": "The pilot generated 5,000 demonstration episodes (4,500 train + 500 validation) and then 300 test-expert episodes, for 5,300 successful expert episodes in total. The 300 test-expert episodes were eval-only, but they still count against the 5,000-episode cap.",
+  "data_hashes": {
+    "demos_s6n3_5k.npz": "16d5c49a52aec7c8926dc997e7a8dd22f0b6a9a7414037d5f1c1f1ef089bddaa",
+    "test_expert_s6n3.npz": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d",
+    "splits.json": "5e4d3ec3ca218a2aadfc53215542e80c70d752fa3c9f6ccad914a79656d836c5"
+  },
+  "raw_records": {
+    "raw_main.jsonl": {
+      "sha256": "082e7765bdb8079c59629d4e2ce04972500819f99aed5c0ac09dc775d4ea09e8",
+      "arms": 18
+    },
+    "raw_holdout.jsonl": {
+      "sha256": "1a89c66b9c4b535289a2eb07618cb0a2936cd8c03606b543ec8b1c74cdfed337",
+      "arms": 6
+    }
+  },
+  "report": "../../reports/pilot-v1/pilot_report.md",
+  "archived_artifacts": "../../archive/pilot-v1/",
+  "versions": "Not recorded at run time. All 24 raw records report device=cpu. The current environment is recorded in ../../env/versions.json and ../../env/hardware.json.",
+  "notes": [
+    "The pilot's 24 arms used 4,500 train / 500 validation and a separate 300-episode test-expert set.",
+    "All 24 raw records say device=cpu; the pilot plan text claimed GPU use, so the GPU measurements in that text cannot be attributed to these artifacts.",
+    "The pilot report's failure table lists only the five largest colour-specific sub-buckets and sums to 53/68 failures; the aggregated counts over all 68 are positioning 35, exploration 11, colour confusion 10, shape confusion 5, wrong attribute 7.",
+    "The pilot used seed-sorted prefixes for the 20%/50% data-efficiency arms; main-v1 uses nested random prefixes of a fixed permutation.",
+    "Superseded by main-v1, which generates exactly 5,000 expert episodes and records complete provenance."
+  ],
+  "superseded_by": "../main-v1/manifest.json"
+}

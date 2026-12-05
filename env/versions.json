@@ -1,0 +1,21 @@
+{
+  "python": "3.11.18",
+  "python_full": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+  "platform": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "torch": "2.5.1+cu121",
+  "torchvision": "0.20.1+cu121",
+  "numpy": "2.4.6",
+  "gymnasium": "1.4.0",
+  "minigrid": "3.3.0",
+  "matplotlib": "3.11.2",
+  "pandas": "3.1.2",
+  "PyYAML": "6.0.4",
+  "pygame": null,
+  "scipy": null,
+  "scikit-learn": null,
+  "imageio": "2.38.2",
+  "tqdm": null,
+  "torch_cuda": "12.1",
+  "cudnn": 90100
+}

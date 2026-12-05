@@ -1,0 +1,15 @@
+# Generated / large artefacts
+archive/
+runs/*/trajs/
+runs/*/logs/
+*.err
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store

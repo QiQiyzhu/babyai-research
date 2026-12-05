@@ -1,0 +1,182 @@
+{
+  "created_utc": "2026-12-05T08:59:51Z",
+  "command": "src/gen_demos.py --force",
+  "cwd": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai",
+  "git": {
+    "commit": null,
+    "commit_short": null,
+    "dirty_tracked": false,
+    "status_tracked": ""
+  },
+  "versions": {
+    "python": "3.11.18",
+    "python_full": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+    "executable": "/home/edrid/.local/share/miniconda3/envs/babyai-bc/bin/python",
+    "conda_prefix": null,
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "numpy": "2.4.6",
+    "gymnasium": "1.4.0",
+    "minigrid": "3.3.0",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2",
+    "PyYAML": "6.0.4",
+    "imageio": "2.38.2",
+    "pygame-ce": "2.5.8",
+    "torch_cuda_build": "12.1",
+    "cudnn": 90100
+  },
+  "hardware": {
+    "os": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+    "kernel": "6.12.118+deb13-amd64",
+    "arch": "x86_64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+    "logical_cores": 20,
+    "ram_gb": 15.35,
+    "free_disk_gb_home": 1747.7,
+    "gpu": {
+      "available": true,
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "total_memory_gb": 7.75,
+      "capability": "8.9",
+      "driver": "550.163.01",
+      "cuda": "12.1",
+      "cudnn": 90100
+    }
+  },
+  "config": {
+    "env_id": "BabyAI-GoToLocalS6N3-v0",
+    "n_train": 4200,
+    "n_val": 500,
+    "n_test_expert": 300,
+    "budget_total": 5000,
+    "split_seed": 12345,
+    "subset_seed": 2026,
+    "test_seed_start": 1000000
+  },
+  "budget": {
+    "expert_episodes_total": 5000,
+    "train": 4200,
+    "validation": 500,
+    "test_expert": 300,
+    "test_closed_loop": 300,
+    "holdout": "subset of the training split; no extra expert episodes",
+    "note": "4,700 pool episodes are split by environment seed into 4,200 train + 500 validation; the 300 test-expert episodes are generated on the 300 closed-loop test seeds and are used only for off-policy action accuracy (never training or selection)."
+  },
+  "files": {
+    "demos_pool": {
+      "path": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1/demos_s6n3_pool4700.npz",
+      "sha256": "43c2bae6db44872cee5ee34c525516c25f5b831b8b3d8b3d840ed18376d41000",
+      "bytes": 221721,
+      "episodes": 4700,
+      "transitions": 17327
+    },
+    "test_expert": {
+      "path": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1/test_expert_s6n3_300.npz",
+      "sha256": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d",
+      "bytes": 16419,
+      "episodes": 300,
+      "transitions": 1099
+    },
+    "splits": {
+      "path": "/home/edrid/Documents/deepseek-harness/default-workspace/babyai/data/main-v1/splits.json",
+      "sha256": "9c23be28437bc2f2e97dd9db97275a05f8f8aadae957c3d49b967e5dc2070ca5",
+      "bytes": 95453
+    }
+  },
+  "splits": {
+    "train": 4200,
+    "val": 500,
+    "test_s6n3": 300,
+    "test_s7n4": 300,
+    "train_seed_range": [
+      0,
+      4699
+    ],
+    "val_seed_range": [
+      5,
+      4695
+    ],
+    "test_seed_range": [
+      1000000,
+      1000299
+    ],
+    "train_order_sha256": "f482f8eaf1504a21c59fded003e3e02a71e14bd9ff3c7d8783c700542bf9d7a0"
+  },
+  "expert": {
+    "pool": {
+      "episodes": 4700,
+      "transitions": 17327,
+      "steps_mean": 3.687,
+      "steps_median": 3.0,
+      "steps_min": 1,
+      "steps_max": 13,
+      "action_counts": {
+        "left": 3826,
+        "right": 3738,
+        "forward": 9763,
+        "pickup": 0,
+        "drop": 0,
+        "toggle": 0,
+        "done": 0
+      },
+      "action_fractions": {
+        "left": 0.2208,
+        "right": 0.2157,
+        "forward": 0.5635,
+        "pickup": 0.0,
+        "drop": 0.0,
+        "toggle": 0.0,
+        "done": 0.0
+      }
+    },
+    "test_expert": {
+      "episodes": 300,
+      "transitions": 1099,
+      "steps_mean": 3.663,
+      "steps_median": 4.0,
+      "steps_min": 1,
+      "steps_max": 8,
+      "action_counts": {
+        "left": 235,
+        "right": 257,
+        "forward": 607,
+        "pickup": 0,
+        "drop": 0,
+        "toggle": 0,
+        "done": 0
+      },
+      "action_fractions": {
+        "left": 0.2138,
+        "right": 0.2338,
+        "forward": 0.5523,
+        "pickup": 0.0,
+        "drop": 0.0,
+        "toggle": 0.0,
+        "done": 0.0
+      }
+    }
+  },
+  "vocab": {
+    "size": 13,
+    "words": [
+      "a",
+      "ball",
+      "blue",
+      "box",
+      "go",
+      "green",
+      "grey",
+      "key",
+      "purple",
+      "red",
+      "the",
+      "to",
+      "yellow"
+    ]
+  },
+  "oov": {
+    "test_expert": [],
+    "s7n4_test": []
+  }
+}

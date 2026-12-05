@@ -1,0 +1,6 @@
+# sha256 of the pilot-v1 artifacts before archival
+16d5c49a52aec7c8926dc997e7a8dd22f0b6a9a7414037d5f1c1f1ef089bddaa  data/demos_s6n3_5k.npz
+e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d  data/test_expert_s6n3.npz
+5e4d3ec3ca218a2aadfc53215542e80c70d752fa3c9f6ccad914a79656d836c5  data/splits.json
+082e7765bdb8079c59629d4e2ce04972500819f99aed5c0ac09dc775d4ea09e8  results_gpu/raw.jsonl
+1a89c66b9c4b535289a2eb07618cb0a2936cd8c03606b543ec8b1c74cdfed337  results_holdout_gpu/raw.jsonl

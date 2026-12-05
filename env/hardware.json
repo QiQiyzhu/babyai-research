@@ -1,0 +1,17 @@
+{
+  "os": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+  "kernel": "6.12.118+deb13-amd64",
+  "arch": "x86_64",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+  "logical_cores": 20,
+  "ram_gb": 15.35,
+  "gpu": {
+    "available": true,
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "total_memory_gb": 7.75,
+    "capability": "8.9",
+    "driver": "550.163.01",
+    "cuda": "12.1",
+    "cudnn": 90100
+  }
+}

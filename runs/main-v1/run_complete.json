@@ -1,0 +1,36 @@
+{
+  "run_id": "main-v1",
+  "finished_utc": "2026-12-05T09:12:44Z",
+  "n_records_this_invocation": 24,
+  "arms": [
+    "concat_f1_s0",
+    "concat_f1_s1",
+    "concat_f1_s2",
+    "concat_f0.5_s0",
+    "concat_f0.5_s1",
+    "concat_f0.5_s2",
+    "concat_f0.2_s0",
+    "concat_f0.2_s1",
+    "concat_f0.2_s2",
+    "film_f1_s0",
+    "film_f1_s1",
+    "film_f1_s2",
+    "film_f0.5_s0",
+    "film_f0.5_s1",
+    "film_f0.5_s2",
+    "film_f0.2_s0",
+    "film_f0.2_s1",
+    "film_f0.2_s2",
+    "concat_f1_s0_holdout",
+    "concat_f1_s1_holdout",
+    "concat_f1_s2_holdout",
+    "film_f1_s0_holdout",
+    "film_f1_s1_holdout",
+    "film_f1_s2_holdout"
+  ],
+  "wall_seconds": 540.4,
+  "devices": {
+    "train": "cuda",
+    "eval": "cpu"
+  }
+}

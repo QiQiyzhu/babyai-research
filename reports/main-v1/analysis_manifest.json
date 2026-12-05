@@ -1,0 +1,32 @@
+{
+  "run_id": "main-v1",
+  "generated_utc": "2026-12-05T09:15:29Z",
+  "training_commit": "e75b3282566ac6c6b3e934ec27bad81df703caae",
+  "training_src_sha256": "246bb2bddc962acbb34e97463c0fb52612c8d3b25a030749847a633b31ba113a",
+  "analysis_commit": "5de9a1e3e3e5ef4bc7faa43b9bb1f66148df91e6",
+  "analysis_src_sha256": "b1e81a05edefa84a2a7f91918bee0692dc851ca714ad94c39ea200f1dd061ca5",
+  "training_code_unchanged": true,
+  "note": "Only src/analyze.py changed after the training run: the mission-table unpacking bug, the S7 table extraction and the report findings/limitations/formatting. bc_lib.py and run_experiments.py are byte-identical between the training commit and the analysis commit.",
+  "run_manifest": {
+    "path": "runs/main-v1/manifest.json",
+    "sha256": "963c0fce4212d856f71abee93c53bce518b262a89673cfb9badebd7f97677940"
+  },
+  "data": {
+    "demos_sha256": "43c2bae6db44872cee5ee34c525516c25f5b831b8b3d8b3d840ed18376d41000",
+    "test_expert_sha256": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d",
+    "splits_sha256": "9c23be28437bc2f2e97dd9db97275a05f8f8aadae957c3d49b967e5dc2070ca5",
+    "data_manifest_sha256": "4b1378ca0e984cdbf8f48b6ad94e904c14a3db5ea95f2f4be1fb1e9e9828b4fd"
+  },
+  "evaluation": {
+    "s6n3_seeds_sha256": "e6aa62b16fe79d7919b240e0cdef87f710d74b6d762a9ae2eda3558c7768b2cf",
+    "s7n4_seeds_sha256": "e6aa62b16fe79d7919b240e0cdef87f710d74b6d762a9ae2eda3558c7768b2cf"
+  },
+  "report": {
+    "path": "reports/main-v1/report.md",
+    "sha256": "51ccf9f5661ea407b81763ab5cba5960e81d1f183afa8f7ef96dceb25e62a80f"
+  },
+  "summary": {
+    "path": "reports/main-v1/summary.json",
+    "sha256": "d9b835cbdbde2538277a42fb28e2d160d32c5497d14f053ea2eab1eb0d8afa45"
+  }
+}

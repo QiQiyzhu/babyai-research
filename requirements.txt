@@ -1,0 +1,59 @@
+# BabyAI grounded-language imitation — portable Python requirements
+#
+# Tested interpreter : Python 3.11.18
+# Tested CUDA        : 12.1 (NVIDIA driver 550.163.01)
+# PyTorch            : 2.5.1
+# torchvision        : 0.20.1
+#
+# PyTorch and triton wheels are platform-specific: do not copy a venv between
+# Linux and Windows. Install on each machine.
+#
+# CUDA 12.1 (Linux or Windows), two steps:
+#   python -m pip install torch==2.5.1 torchvision==0.20.1 \
+#     --index-url https://download.pytorch.org/whl/cu121
+#   python -m pip install -r requirements.txt
+#
+# CPU-only:
+#   python -m pip install torch==2.5.1 torchvision==0.20.1 \
+#     --index-url https://download.pytorch.org/whl/cpu
+#   python -m pip install -r requirements.txt
+#
+# The exact Linux freeze (torch==2.5.1+cu121, nvidia-*, triton) is kept in
+# env/requirements.lock for the record; it is Linux-specific and not portable
+# to Windows. This file deliberately omits nvidia-* and triton so that torch's
+# wheel metadata installs the correct platform-specific dependencies.
+# ---------------------------------------------------------------------------
+
+torch==2.5.1
+torchvision==0.20.1
+
+# direct dependencies
+numpy==2.4.6
+gymnasium==1.4.0
+minigrid==3.3.0
+matplotlib==3.11.2
+pandas==3.1.2
+PyYAML==6.0.4
+pygame-ce==2.5.8
+imageio==2.38.2
+pillow==13.0.0
+
+# transitive pins from the recorded Linux environment
+cloudpickle==3.1.3
+contourpy==1.3.3
+cycler==0.12.1
+Farama-Notifications==0.0.6
+filelock==4.2.4
+fonttools==4.69.1
+fsspec==2026.9.0
+Jinja2==3.1.6
+kiwisolver==1.5.1
+MarkupSafe==3.0.3
+mpmath==1.3.0
+networkx==3.6.1
+packaging==26.3
+pyparsing==3.3.3
+python-dateutil==4.0.0
+sympy==1.13.1
+typing_extensions==4.16.0
+tzdata==2026.6

@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-05T09:03:36Z",
+  "command": "src/floor_baselines.py",
+  "git": {
+    "commit": "e75b3282566ac6c6b3e934ec27bad81df703caae",
+    "commit_short": "e75b3282566a",
+    "dirty_tracked": false,
+    "status_tracked": ""
+  },
+  "env_id": "BabyAI-GoToLocalS6N3-v0",
+  "n_seeds": 300,
+  "seeds_sha256": "e6aa62b16fe79d7919b240e0cdef87f710d74b6d762a9ae2eda3558c7768b2cf",
+  "rng_seed": 0,
+  "policies": {
+    "always_forward": {
+      "success": 0.03666666666666667,
+      "mean_steps": 34.733333333333334,
+      "n": 300
+    },
+    "always_left": {
+      "success": 0.0,
+      "mean_steps": 36.0,
+      "n": 300
+    },
+    "always_right": {
+      "success": 0.0,
+      "mean_steps": 36.0,
+      "n": 300
+    },
+    "random7": {
+      "success": 0.3333333333333333,
+      "mean_steps": 30.123333333333335,
+      "n": 300
+    },
+    "random3": {
+      "success": 0.48333333333333334,
+      "mean_steps": 25.43,
+      "n": 300
+    }
+  },
+  "note": "random7/random3 use one shared np.random.default_rng(0) stream in this order."
+}
