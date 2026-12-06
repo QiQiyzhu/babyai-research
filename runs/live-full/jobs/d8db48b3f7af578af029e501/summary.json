@@ -1,0 +1,72 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-film-joint-f100-s1-random-std-h128.json",
+    "tag": "id-film-joint-f100-s1-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s6n3",
+    "mode": "branches",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "85a91dd17e173653a19ea0fe16a4bdcd72192fe0b06618c66e7f6153b8e1a635"
+  },
+  "checkpoint_sha256": "85a91dd17e173653a19ea0fe16a4bdcd72192fe0b06618c66e7f6153b8e1a635",
+  "raw_sha256": "6b117dee652328e9d51b1ae7a936b8fe1059b2a44ba01b516af18148f0fa753d",
+  "episodes": 1200,
+  "summary": [
+    {
+      "case": "AA",
+      "n": 300,
+      "success": null,
+      "mean_return": null,
+      "median_success_steps": null,
+      "mean_steps": 3.92,
+      "timeouts": 5,
+      "last8_alt_failure": 0,
+      "first_candidate_A": 0.8266666666666667,
+      "first_candidate_B": 0.15666666666666668,
+      "no_candidate": 0.016666666666666666
+    },
+    {
+      "case": "AB",
+      "n": 300,
+      "success": null,
+      "mean_return": null,
+      "median_success_steps": null,
+      "mean_steps": 3.8333333333333335,
+      "timeouts": 4,
+      "last8_alt_failure": 0,
+      "first_candidate_A": 0.83,
+      "first_candidate_B": 0.15666666666666668,
+      "no_candidate": 0.013333333333333334
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": null,
+      "mean_return": null,
+      "median_success_steps": null,
+      "mean_steps": 3.67,
+      "timeouts": 2,
+      "last8_alt_failure": 0,
+      "first_candidate_A": 0.12,
+      "first_candidate_B": 0.8733333333333333,
+      "no_candidate": 0.006666666666666667
+    },
+    {
+      "case": "BB",
+      "n": 300,
+      "success": null,
+      "mean_return": null,
+      "median_success_steps": null,
+      "mean_steps": 3.966666666666667,
+      "timeouts": 5,
+      "last8_alt_failure": 0,
+      "first_candidate_A": 0.11666666666666667,
+      "first_candidate_B": 0.8666666666666667,
+      "no_candidate": 0.016666666666666666
+    }
+  ],
+  "new_expert_calls": 0
+}

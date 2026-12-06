@@ -1,0 +1,30 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-film-none-f100-s2-random-std-h128.json",
+    "tag": "id-film-none-f100-s2-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s6n3",
+    "mode": "putnext",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "d1b6dc56e711ca3d45fb946aa5b0c30899c197bff5f7f50bae84cb336d9d06e6"
+  },
+  "checkpoint_sha256": "d1b6dc56e711ca3d45fb946aa5b0c30899c197bff5f7f50bae84cb336d9d06e6",
+  "raw_sha256": "4653e28481214dbd46078ad1a8e1c197b75ab20294d2da0119fa78d7e1c7b89b",
+  "episodes": 300,
+  "summary": [
+    {
+      "case": "putnext",
+      "n": 300,
+      "success": 0.95,
+      "mean_return": 0.82525,
+      "median_success_steps": 9,
+      "mean_steps": 13.58,
+      "timeouts": 15,
+      "last8_alt_failure": 0
+    }
+  ],
+  "new_expert_calls": 0
+}

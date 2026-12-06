@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "complete": true,
+    "runtime": {
+      "python": "3.12.3",
+      "numpy": "2.3.5",
+      "torch": "2.10.0+cpu",
+      "gymnasium": "1.4.0",
+      "minigrid": "3.3.0",
+      "minigrid_path": "/root/projects/babyai-live/babyai-real-experiments/.venv-live/lib/python3.12/site-packages/minigrid/__init__.py",
+      "gymnasium_path": "/root/projects/babyai-live/babyai-real-experiments/.venv-live/lib/python3.12/site-packages/gymnasium/__init__.py",
+      "device": "cpu",
+      "expert_calls": 0,
+      "code_hash": "f043909f5c8056568cd8e8ee9c0370b5b1ef2362a12a2bc7b360e009bcf34c69"
+    },
+    "inputs": {
+      "splits.json": "9c23be28437bc2f2e97dd9db97275a05f8f8aadae957c3d49b967e5dc2070ca5",
+      "data_manifest.json": "4b1378ca0e984cdbf8f48b6ad94e904c14a3db5ea95f2f4be1fb1e9e9828b4fd",
+      "demos_s6n3_pool4700.npz": "43c2bae6db44872cee5ee34c525516c25f5b831b8b3d8b3d840ed18376d41000",
+      "test_expert_s6n3_300.npz": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d"
+    },
+    "code_hash": "f043909f5c8056568cd8e8ee9c0370b5b1ef2362a12a2bc7b360e009bcf34c69"
+  },
+  "results": {
+    "original": {
+      "checked": 5000,
+      "passed": 5000,
+      "failures": [],
+      "status": "PASS"
+    },
+    "space": {
+      "checked": 4200,
+      "passed": 4200,
+      "failures": [],
+      "status": "PASS"
+    },
+    "color": {
+      "checked": 4200,
+      "passed": 4200,
+      "failures": [],
+      "status": "PASS"
+    },
+    "type": {
+      "checked": 4200,
+      "passed": 4200,
+      "failures": [],
+      "status": "PASS"
+    },
+    "semantic": {
+      "checked": 4200,
+      "passed": 4200,
+      "failures": [],
+      "status": "PASS"
+    },
+    "joint": {
+      "checked": 4200,
+      "passed": 4200,
+      "failures": [],
+      "status": "PASS"
+    },
+    "remap": {
+      "checked": 695,
+      "passed": 695,
+      "failures": [],
+      "status": "PASS"
+    }
+  },
+  "status": "PASS",
+  "new_expert_calls": 0
+}

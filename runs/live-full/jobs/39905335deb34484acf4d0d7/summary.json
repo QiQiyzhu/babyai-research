@@ -1,0 +1,54 @@
+{
+  "job": {
+    "record": "runs/main-v2-pilot/records/id-film-joint-f20-s1-random-std-h128.json",
+    "tag": "id-film-joint-f20-s1-random-std-h128",
+    "run": "main-v2-pilot",
+    "env": "s6n3",
+    "mode": "pair",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "557f25af042b0f60b7a1da193675b8f6026f685eff871112cf978e037ddece1d"
+  },
+  "checkpoint_sha256": "557f25af042b0f60b7a1da193675b8f6026f685eff871112cf978e037ddece1d",
+  "raw_sha256": "f5688ebb7c05a457091cb1686ea3c20a3791027ca71ff93c5d10bde7151db28b",
+  "episodes": 600,
+  "summary": [
+    {
+      "case": "A",
+      "n": 300,
+      "success": 0.7666666666666667,
+      "mean_return": 0.6563333333333333,
+      "median_success_steps": 5.0,
+      "mean_steps": 12.813333333333333,
+      "timeouts": 70,
+      "last8_alt_failure": 21,
+      "first_candidate_A": 0.5,
+      "first_candidate_B": 0.4533333333333333,
+      "no_candidate": 0.04666666666666667,
+      "first_candidate_correct": 0.5
+    },
+    {
+      "case": "B",
+      "n": 300,
+      "success": 0.8266666666666667,
+      "mean_return": 0.7028333333333333,
+      "median_success_steps": 5.0,
+      "mean_steps": 11.193333333333333,
+      "timeouts": 52,
+      "last8_alt_failure": 16,
+      "first_candidate_A": 0.43666666666666665,
+      "first_candidate_B": 0.5266666666666666,
+      "no_candidate": 0.03666666666666667,
+      "first_candidate_correct": 0.5266666666666666
+    },
+    {
+      "case": "paired-both",
+      "n": 300,
+      "success": 0.6333333333333333,
+      "both_first_candidate_correct": 0.11
+    }
+  ],
+  "new_expert_calls": 0
+}

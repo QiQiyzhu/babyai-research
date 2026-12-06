@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-pilot/records/id-film-none-f20-s0-random-std-h128.json",
+    "tag": "id-film-none-f20-s0-random-std-h128",
+    "run": "main-v2-pilot",
+    "env": "s8n6",
+    "mode": "sequence",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "26014d4e10a9d1e3533cedebbb4936e29b0643ea1b1f350d2987fba0730cd8da"
+  },
+  "checkpoint_sha256": "26014d4e10a9d1e3533cedebbb4936e29b0643ea1b1f350d2987fba0730cd8da",
+  "raw_sha256": "366c83443ca5f58c05c6d88fc9b612abea60ab17a25b2163382e108362e88a61",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.05,
+      "mean_return": 0.04559375,
+      "median_success_steps": 13,
+      "mean_steps": 122.22666666666667,
+      "timeouts": 285,
+      "last8_alt_failure": 79,
+      "stage_completion_counts": [
+        80,
+        15
+      ],
+      "conditional_stage_success": [
+        0.26666666666666666,
+        0.1875
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.01,
+      "mean_return": 0.009375,
+      "median_success_steps": 12,
+      "mean_steps": 190.21333333333334,
+      "timeouts": 297,
+      "last8_alt_failure": 84,
+      "stage_completion_counts": [
+        80,
+        15,
+        3
+      ],
+      "conditional_stage_success": [
+        0.26666666666666666,
+        0.1875,
+        0.2
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.06666666666666667,
+      "mean_return": 0.060033854166666664,
+      "median_success_steps": 13.0,
+      "mean_steps": 120.41,
+      "timeouts": 280,
+      "last8_alt_failure": 69,
+      "stage_completion_counts": [
+        102,
+        20
+      ],
+      "conditional_stage_success": [
+        0.34,
+        0.19607843137254902
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

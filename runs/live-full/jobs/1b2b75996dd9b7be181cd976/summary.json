@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-pilot/records/id-film-joint-f20-s1-random-std-h128.json",
+    "tag": "id-film-joint-f20-s1-random-std-h128",
+    "run": "main-v2-pilot",
+    "env": "s6n3",
+    "mode": "sequence",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "557f25af042b0f60b7a1da193675b8f6026f685eff871112cf978e037ddece1d"
+  },
+  "checkpoint_sha256": "557f25af042b0f60b7a1da193675b8f6026f685eff871112cf978e037ddece1d",
+  "raw_sha256": "d0930e572fe3653b99034222ed9bb95f80efc6d24b45c50e6488183083fa0497",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.5133333333333333,
+      "mean_return": 0.4482083333333333,
+      "median_success_steps": 10.0,
+      "mean_steps": 40.25,
+      "timeouts": 146,
+      "last8_alt_failure": 53,
+      "stage_completion_counts": [
+        231,
+        154
+      ],
+      "conditional_stage_success": [
+        0.77,
+        0.6666666666666666
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.33,
+      "mean_return": 0.28741666666666665,
+      "median_success_steps": 15,
+      "mean_steps": 77.47,
+      "timeouts": 201,
+      "last8_alt_failure": 75,
+      "stage_completion_counts": [
+        231,
+        154,
+        99
+      ],
+      "conditional_stage_success": [
+        0.77,
+        0.6666666666666666,
+        0.6428571428571429
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.5733333333333334,
+      "mean_return": 0.49825,
+      "median_success_steps": 10.0,
+      "mean_steps": 36.72666666666667,
+      "timeouts": 128,
+      "last8_alt_failure": 52,
+      "stage_completion_counts": [
+        254,
+        172
+      ],
+      "conditional_stage_success": [
+        0.8466666666666667,
+        0.6771653543307087
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

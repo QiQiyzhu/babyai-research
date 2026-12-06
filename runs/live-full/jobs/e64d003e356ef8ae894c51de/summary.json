@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-film-none-f100-s0-random-std-h128.json",
+    "tag": "id-film-none-f100-s0-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s6n3",
+    "mode": "sequence",
+    "intervention": "cycle",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "9138e4b52e7158e56b464383ea4ca037c2f2f00ee923383cae8cf0a9dcaa2940"
+  },
+  "checkpoint_sha256": "9138e4b52e7158e56b464383ea4ca037c2f2f00ee923383cae8cf0a9dcaa2940",
+  "raw_sha256": "8f9542fdc0612fbb7be1e1688afc2c0359a9583dae07da53e5c56a67c418da51",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.8866666666666667,
+      "mean_return": 0.7544583333333333,
+      "median_success_steps": 10.0,
+      "mean_steps": 18.736666666666668,
+      "timeouts": 34,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        288,
+        266
+      ],
+      "conditional_stage_success": [
+        0.96,
+        0.9236111111111112
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.8466666666666667,
+      "mean_return": 0.71525,
+      "median_success_steps": 17.0,
+      "mean_steps": 32.33,
+      "timeouts": 46,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        288,
+        266,
+        254
+      ],
+      "conditional_stage_success": [
+        0.96,
+        0.9236111111111112,
+        0.9548872180451128
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.88,
+      "mean_return": 0.75025,
+      "median_success_steps": 9.0,
+      "mean_steps": 19.02,
+      "timeouts": 36,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        286,
+        264
+      ],
+      "conditional_stage_success": [
+        0.9533333333333334,
+        0.9230769230769231
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

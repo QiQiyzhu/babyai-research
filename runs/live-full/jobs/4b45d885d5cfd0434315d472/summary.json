@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-film-none-f50-s1-random-std-h128.json",
+    "tag": "id-film-none-f50-s1-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s8n6",
+    "mode": "sequence",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "5a3ce8024dbc2f1b94ca5105e514b5c6d41eb66e99200d1b6eff3e66ecc83c5e"
+  },
+  "checkpoint_sha256": "5a3ce8024dbc2f1b94ca5105e514b5c6d41eb66e99200d1b6eff3e66ecc83c5e",
+  "raw_sha256": "cdf87a551b7f2206fc84a5ad51c071e7df1191aad4aa77cd1240b7ce4b83eb82",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.19333333333333333,
+      "mean_return": 0.17245052083333334,
+      "median_success_steps": 14.5,
+      "mean_steps": 106.22333333333333,
+      "timeouts": 242,
+      "last8_alt_failure": 92,
+      "stage_completion_counts": [
+        142,
+        58
+      ],
+      "conditional_stage_success": [
+        0.47333333333333333,
+        0.4084507042253521
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.07333333333333333,
+      "mean_return": 0.06577083333333333,
+      "median_success_steps": 21.5,
+      "mean_steps": 179.53333333333333,
+      "timeouts": 278,
+      "last8_alt_failure": 101,
+      "stage_completion_counts": [
+        142,
+        58,
+        22
+      ],
+      "conditional_stage_success": [
+        0.47333333333333333,
+        0.4084507042253521,
+        0.3793103448275862
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.17666666666666667,
+      "mean_return": 0.15744791666666666,
+      "median_success_steps": 15,
+      "mean_steps": 108.12,
+      "timeouts": 247,
+      "last8_alt_failure": 96,
+      "stage_completion_counts": [
+        148,
+        53
+      ],
+      "conditional_stage_success": [
+        0.49333333333333335,
+        0.3581081081081081
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-pilot/records/id-concat-none-f20-s2-random-std-h128.json",
+    "tag": "id-concat-none-f20-s2-random-std-h128",
+    "run": "main-v2-pilot",
+    "env": "s6n3",
+    "mode": "sequence",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "8d8366451aa1cdbb156368b0f4e0855ff1d8ffcfe0db256711b63a02826d792b"
+  },
+  "checkpoint_sha256": "8d8366451aa1cdbb156368b0f4e0855ff1d8ffcfe0db256711b63a02826d792b",
+  "raw_sha256": "9ceca2639f46d56c12039aeca5dc36cf64a041f3c86ac2b7173f17ef7d53431f",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.38,
+      "mean_return": 0.3324166666666667,
+      "median_success_steps": 9.0,
+      "mean_steps": 48.446666666666665,
+      "timeouts": 186,
+      "last8_alt_failure": 70,
+      "stage_completion_counts": [
+        212,
+        114
+      ],
+      "conditional_stage_success": [
+        0.7066666666666667,
+        0.5377358490566038
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.13,
+      "mean_return": 0.11344444444444444,
+      "median_success_steps": 14,
+      "mean_steps": 95.94666666666667,
+      "timeouts": 261,
+      "last8_alt_failure": 94,
+      "stage_completion_counts": [
+        212,
+        114,
+        39
+      ],
+      "conditional_stage_success": [
+        0.7066666666666667,
+        0.5377358490566038,
+        0.34210526315789475
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.4033333333333333,
+      "mean_return": 0.35404166666666664,
+      "median_success_steps": 9,
+      "mean_steps": 46.903333333333336,
+      "timeouts": 179,
+      "last8_alt_failure": 71,
+      "stage_completion_counts": [
+        222,
+        121
+      ],
+      "conditional_stage_success": [
+        0.74,
+        0.545045045045045
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-pilot/records/id-concat-joint-f20-s2-random-std-h128.json",
+    "tag": "id-concat-joint-f20-s2-random-std-h128",
+    "run": "main-v2-pilot",
+    "env": "s6n3",
+    "mode": "sequence",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "4f1e31d59028ed3672a9982d32dae109f49a74fcbbbcd0e8cb1a5d39e83d21b9"
+  },
+  "checkpoint_sha256": "4f1e31d59028ed3672a9982d32dae109f49a74fcbbbcd0e8cb1a5d39e83d21b9",
+  "raw_sha256": "3c5e54fe5e6c969eccf213767c9ab547b4d7605ff9a2f3dc25bfbe724075fa31",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.45666666666666667,
+      "mean_return": 0.39825,
+      "median_success_steps": 10,
+      "mean_steps": 43.79333333333334,
+      "timeouts": 163,
+      "last8_alt_failure": 54,
+      "stage_completion_counts": [
+        217,
+        137
+      ],
+      "conditional_stage_success": [
+        0.7233333333333334,
+        0.631336405529954
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.22666666666666666,
+      "mean_return": 0.1985,
+      "median_success_steps": 13.5,
+      "mean_steps": 86.9,
+      "timeouts": 232,
+      "last8_alt_failure": 78,
+      "stage_completion_counts": [
+        217,
+        137,
+        68
+      ],
+      "conditional_stage_success": [
+        0.7233333333333334,
+        0.631336405529954,
+        0.49635036496350365
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.4666666666666667,
+      "mean_return": 0.40779166666666666,
+      "median_success_steps": 10.0,
+      "mean_steps": 43.11,
+      "timeouts": 160,
+      "last8_alt_failure": 56,
+      "stage_completion_counts": [
+        238,
+        140
+      ],
+      "conditional_stage_success": [
+        0.7933333333333333,
+        0.5882352941176471
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

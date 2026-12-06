@@ -1,0 +1,54 @@
+{
+  "job": {
+    "record": "runs/main-v2-holdout100/records/preserve-film-joint-f100-s2-random-std-h128.json",
+    "tag": "preserve-film-joint-f100-s2-random-std-h128",
+    "run": "main-v2-holdout100",
+    "env": "s6n3",
+    "mode": "ood",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "1647d448b05131ddefbfc66ade1461873f4fb8a2583ee975ef08eb71b67c33e4"
+  },
+  "checkpoint_sha256": "1647d448b05131ddefbfc66ade1461873f4fb8a2583ee975ef08eb71b67c33e4",
+  "raw_sha256": "e183d4845febc255ea99e501da96e374b0e479173e1ee129f0b3d79a75d45b99",
+  "episodes": 300,
+  "summary": [
+    {
+      "case": "ood",
+      "n": 300,
+      "success": 0.98,
+      "mean_return": 0.8860833333333333,
+      "median_success_steps": 3.0,
+      "mean_steps": 4.476666666666667,
+      "timeouts": 6,
+      "last8_alt_failure": 4,
+      "mission_breakdown": {
+        "green box": {
+          "n": 100,
+          "success": 0.99
+        },
+        "red key": {
+          "n": 100,
+          "success": 0.98
+        },
+        "yellow ball": {
+          "n": 100,
+          "success": 0.97
+        }
+      },
+      "initial_visible_success": {
+        "True": {
+          "n": 189,
+          "success": 1
+        },
+        "False": {
+          "n": 111,
+          "success": 0.9459459459459459
+        }
+      }
+    }
+  ],
+  "new_expert_calls": 0
+}

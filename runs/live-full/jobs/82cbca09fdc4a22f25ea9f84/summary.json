@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-film-none-f100-s1-random-std-h128.json",
+    "tag": "id-film-none-f100-s1-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s6n3",
+    "mode": "sequence",
+    "intervention": "cycle",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "b7a05fbcaa658479419f84f66f624a2734eacc1f200eaae2cfe157b1e4e0a72c"
+  },
+  "checkpoint_sha256": "b7a05fbcaa658479419f84f66f624a2734eacc1f200eaae2cfe157b1e4e0a72c",
+  "raw_sha256": "9397f3887922dc14edab8414dbe78b902a2f08d46abe73adac54a16aa490874d",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.93,
+      "mean_return": 0.79975,
+      "median_success_steps": 9,
+      "mean_steps": 15.46,
+      "timeouts": 21,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        290,
+        279
+      ],
+      "conditional_stage_success": [
+        0.9666666666666667,
+        0.9620689655172414
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.88,
+      "mean_return": 0.7569722222222223,
+      "median_success_steps": 15.0,
+      "mean_steps": 27.723333333333333,
+      "timeouts": 36,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        290,
+        279,
+        264
+      ],
+      "conditional_stage_success": [
+        0.9666666666666667,
+        0.9620689655172414,
+        0.946236559139785
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.9266666666666666,
+      "mean_return": 0.7902916666666666,
+      "median_success_steps": 10.0,
+      "mean_steps": 16.19,
+      "timeouts": 22,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        297,
+        278
+      ],
+      "conditional_stage_success": [
+        0.99,
+        0.936026936026936
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

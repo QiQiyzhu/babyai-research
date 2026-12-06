@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-film-none-f50-s2-random-std-h128.json",
+    "tag": "id-film-none-f50-s2-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s8n6",
+    "mode": "sequence",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "84c51e8e2df8f73cded09d327096da2e4100877e5fec3211b17c975eb360afcf"
+  },
+  "checkpoint_sha256": "84c51e8e2df8f73cded09d327096da2e4100877e5fec3211b17c975eb360afcf",
+  "raw_sha256": "25314b104c3abbaed7eda2b656d640e4b8f58796b73f37a26d3eefc44a473649",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.24333333333333335,
+      "mean_return": 0.22113802083333334,
+      "median_success_steps": 13,
+      "mean_steps": 100.01,
+      "timeouts": 227,
+      "last8_alt_failure": 100,
+      "stage_completion_counts": [
+        180,
+        73
+      ],
+      "conditional_stage_success": [
+        0.6,
+        0.40555555555555556
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.13,
+      "mean_return": 0.1186875,
+      "median_success_steps": 19,
+      "mean_steps": 169.45333333333335,
+      "timeouts": 261,
+      "last8_alt_failure": 116,
+      "stage_completion_counts": [
+        180,
+        73,
+        39
+      ],
+      "conditional_stage_success": [
+        0.6,
+        0.40555555555555556,
+        0.5342465753424658
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.27,
+      "mean_return": 0.2426953125,
+      "median_success_steps": 14,
+      "mean_steps": 97.32333333333334,
+      "timeouts": 219,
+      "last8_alt_failure": 103,
+      "stage_completion_counts": [
+        166,
+        81
+      ],
+      "conditional_stage_success": [
+        0.5533333333333333,
+        0.4879518072289157
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

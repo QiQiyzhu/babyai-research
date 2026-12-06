@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-film-joint-f100-s2-random-std-h128.json",
+    "tag": "id-film-joint-f100-s2-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s6n3",
+    "mode": "sequence",
+    "intervention": "cycle",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "24c7ac4284ff7ac3a87e402f2730fea02cb3c054b756d58b7f3e541f2d0275f8"
+  },
+  "checkpoint_sha256": "24c7ac4284ff7ac3a87e402f2730fea02cb3c054b756d58b7f3e541f2d0275f8",
+  "raw_sha256": "f66d373e669438bbc27089df87b3059a475cdd5171eb583aecef4e8125b1727e",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.9833333333333333,
+      "mean_return": 0.876875,
+      "median_success_steps": 8,
+      "mean_steps": 9.716666666666667,
+      "timeouts": 5,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        298,
+        295
+      ],
+      "conditional_stage_success": [
+        0.9933333333333333,
+        0.9899328859060402
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.97,
+      "mean_return": 0.8646388888888888,
+      "median_success_steps": 12,
+      "mean_steps": 15.883333333333333,
+      "timeouts": 9,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        298,
+        295,
+        291
+      ],
+      "conditional_stage_success": [
+        0.9933333333333333,
+        0.9899328859060402,
+        0.9864406779661017
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.97,
+      "mean_return": 0.8660833333333333,
+      "median_success_steps": 8,
+      "mean_steps": 10.473333333333333,
+      "timeouts": 9,
+      "last8_alt_failure": 0,
+      "stage_completion_counts": [
+        299,
+        291
+      ],
+      "conditional_stage_success": [
+        0.9966666666666667,
+        0.9732441471571907
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}

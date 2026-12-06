@@ -1,0 +1,12 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.3.5",
+  "torch": "2.10.0+cpu",
+  "gymnasium": "1.4.0",
+  "minigrid": "3.3.0",
+  "minigrid_path": "/root/projects/babyai-live/babyai-real-experiments/.venv-live/lib/python3.12/site-packages/minigrid/__init__.py",
+  "gymnasium_path": "/root/projects/babyai-live/babyai-real-experiments/.venv-live/lib/python3.12/site-packages/gymnasium/__init__.py",
+  "device": "cpu",
+  "expert_calls": 0,
+  "code_hash": "f043909f5c8056568cd8e8ee9c0370b5b1ef2362a12a2bc7b360e009bcf34c69"
+}

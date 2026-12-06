@@ -1,0 +1,76 @@
+{
+  "job": {
+    "record": "runs/main-v2-curve/records/id-concat-joint-f50-s2-random-std-h128.json",
+    "tag": "id-concat-joint-f50-s2-random-std-h128",
+    "run": "main-v2-curve",
+    "env": "s6n3",
+    "mode": "sequence",
+    "intervention": "none",
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full",
+    "casefile": "/root/projects/babyai-live/babyai-real-experiments/runs/live-full/cases.json",
+    "profile": "full",
+    "checkpoint_sha256": "9a9ec811d9b3f6bc92289545618b4183c23ee942590a734949c8c0add162dcc0"
+  },
+  "checkpoint_sha256": "9a9ec811d9b3f6bc92289545618b4183c23ee942590a734949c8c0add162dcc0",
+  "raw_sha256": "cadf8ecc75bbcd456256159ae7a6be9ce9fcdb8db79bfebc937ff725a235bd72",
+  "episodes": 900,
+  "summary": [
+    {
+      "case": "AB",
+      "n": 300,
+      "success": 0.42333333333333334,
+      "mean_return": 0.373125,
+      "median_success_steps": 9,
+      "mean_steps": 45.53666666666667,
+      "timeouts": 173,
+      "last8_alt_failure": 69,
+      "stage_completion_counts": [
+        219,
+        127
+      ],
+      "conditional_stage_success": [
+        0.73,
+        0.5799086757990868
+      ]
+    },
+    {
+      "case": "ABC",
+      "n": 300,
+      "success": 0.18,
+      "mean_return": 0.159,
+      "median_success_steps": 12.0,
+      "mean_steps": 91.08,
+      "timeouts": 246,
+      "last8_alt_failure": 99,
+      "stage_completion_counts": [
+        219,
+        127,
+        54
+      ],
+      "conditional_stage_success": [
+        0.73,
+        0.5799086757990868,
+        0.4251968503937008
+      ]
+    },
+    {
+      "case": "BA",
+      "n": 300,
+      "success": 0.44333333333333336,
+      "mean_return": 0.3903333333333333,
+      "median_success_steps": 9,
+      "mean_steps": 44.32,
+      "timeouts": 167,
+      "last8_alt_failure": 74,
+      "stage_completion_counts": [
+        229,
+        133
+      ],
+      "conditional_stage_success": [
+        0.7633333333333333,
+        0.5807860262008734
+      ]
+    }
+  ],
+  "new_expert_calls": 0
+}
