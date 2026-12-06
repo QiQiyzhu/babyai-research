@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "params": {
+    "concat": 129031,
+    "film": 133255,
+    "attention": 133255
+  },
+  "shared_init": true,
+  "attention_weights_and_gradients": true,
+  "original_film_equivalence": true,
+  "gru_reset_and_causal_prefix": true,
+  "scope": "tensor checks, not simulator integration"
+}

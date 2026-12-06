@@ -1,0 +1,56 @@
+{
+  "job": {
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-eval",
+    "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-cases.json",
+    "cases_sha": "69e28723cdff15866693ad3afd44723e834f49a7d11b181231c906d84020ab1b",
+    "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-train/records/film-none-aux0-mem0-reset0-f100-s2.json",
+    "checkpoint": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-train/checkpoints/film-none-aux0-mem0-reset0-f100-s2.pt",
+    "checkpoint_sha256": "80b6648cadd888515aa11ed9c19463cd5d1f1ba04bdf38685a8903a001ba4fe7",
+    "tag": "film-none-aux0-mem0-reset0-f100-s2",
+    "env": "s6n3",
+    "mode": "ood",
+    "order": null,
+    "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+    "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908"
+  },
+  "raw_sha256": "3fd39cf655e6327641903288ba83d2f1deb20f46050c6af8caedd76eed755964",
+  "episodes": 300,
+  "metrics": {
+    "greedy": {
+      "n": 300,
+      "success": 0.8866666666666667,
+      "mean_return": 0.7866666666666666,
+      "mean_steps": 8.08,
+      "median_success_steps": 4.0,
+      "mean_interventions": 0,
+      "intervention_rate": 0.0,
+      "timeouts": 34,
+      "alternating_failures": 25,
+      "visibility": {
+        "True": {
+          "n": 183,
+          "success": 0.907103825136612
+        },
+        "False": {
+          "n": 117,
+          "success": 0.8547008547008547
+        }
+      },
+      "mission_breakdown": {
+        "green box": {
+          "n": 100,
+          "success": 0.9
+        },
+        "red key": {
+          "n": 100,
+          "success": 0.88
+        },
+        "yellow ball": {
+          "n": 100,
+          "success": 0.88
+        }
+      }
+    }
+  },
+  "new_expert_calls": 0
+}

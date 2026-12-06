@@ -1,0 +1,93 @@
+{
+  "job": {
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+    "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/strict-film-joint-a1-m1-r1-f20-s0.json",
+    "tag": "strict-film-joint-a1-m1-r1-f20-s0",
+    "config": {
+      "family": "strict",
+      "variant": "film",
+      "aug": "joint",
+      "aux": true,
+      "memory": true,
+      "reset_memory": true,
+      "fraction": 20,
+      "seed": 0
+    },
+    "checkpoint_sha256": "3e44ce5c87ad6d6ba5bd3637b0d69d2a682a0e0d3ece5bd3a103ef033b575d42",
+    "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+    "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+    "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+    "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+    "env": "s6n3",
+    "mode": "fresh",
+    "limit": 12
+  },
+  "raw_sha256": "5e63d3678ed401cb3bbf9ce7edc7159c2a2613146ed4af8294cb615113804f7e",
+  "episodes": 12,
+  "metrics": {
+    "greedy": {
+      "n": 12,
+      "success": 0.4166666666666667,
+      "mean_return": 0.38958333333333334,
+      "mean_steps": 22.083333333333332,
+      "median_success_steps": 2,
+      "mean_interventions": 0,
+      "intervention_rate": 0.0,
+      "timeouts": 7,
+      "alternating_failures": 0,
+      "visibility": {
+        "True": {
+          "n": 8,
+          "success": 0.625
+        },
+        "False": {
+          "n": 4,
+          "success": 0
+        }
+      },
+      "mission_breakdown": {
+        "blue ball": {
+          "n": 1,
+          "success": 0
+        },
+        "blue key": {
+          "n": 1,
+          "success": 1
+        },
+        "green ball": {
+          "n": 1,
+          "success": 1
+        },
+        "grey box": {
+          "n": 1,
+          "success": 0
+        },
+        "purple box": {
+          "n": 1,
+          "success": 0
+        },
+        "purple key": {
+          "n": 1,
+          "success": 0
+        },
+        "red box": {
+          "n": 2,
+          "success": 1
+        },
+        "yellow ball": {
+          "n": 1,
+          "success": 0
+        },
+        "yellow box": {
+          "n": 1,
+          "success": 0
+        },
+        "yellow key": {
+          "n": 2,
+          "success": 0.5
+        }
+      }
+    }
+  },
+  "new_expert_calls": 0
+}

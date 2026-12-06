@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "data_sha256": {
+    "data_manifest.json": "4b1378ca0e984cdbf8f48b6ad94e904c14a3db5ea95f2f4be1fb1e9e9828b4fd",
+    "test_expert_s6n3_300.npz": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d",
+    "demos_s6n3_pool4700.npz": "43c2bae6db44872cee5ee34c525516c25f5b831b8b3d8b3d840ed18376d41000",
+    "splits.json": "9c23be28437bc2f2e97dd9db97275a05f8f8aadae957c3d49b967e5dc2070ca5"
+  },
+  "n_train_episodes": 840,
+  "n_train_transitions": 3053,
+  "torch": "2.10.0+cpu",
+  "checks": [
+    "visible target label probability mass sums to 1",
+    "causal prefix and streaming step logits agree",
+    "raw forward bitwise equal to existing model",
+    "same-capacity reset memory ignores prior hidden state",
+    "held-out combinations excluded from remapped augmentation",
+    "transitions unchanged"
+  ],
+  "real_simulator_evaluated": false,
+  "offline_smoke": {
+    "tag": "film-joint-aux1-mem1-reset0-f20-s0",
+    "n_train": 840,
+    "n_transitions": 3053,
+    "n_val": 500,
+    "epochs": 2,
+    "best_epoch": 2,
+    "best_val_acc": 0.7703349282296651,
+    "test_expert": {
+      "acc": 0.7470427661510464,
+      "loss": 0.5576596767713635,
+      "n": 1099,
+      "loc_acc": 0.5250227479526842,
+      "loc_loss": 1.1463606524619327
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.9309634377516726,
+        "train_aux_loss": 2.868303758372567,
+        "val_loss": 0.7270407669091719,
+        "val_acc": 0.7208931419457735,
+        "val_loc_acc": 0.493886230728336,
+        "updates": 48,
+        "transforms": {
+          "joint": 215,
+          "original": 193,
+          "semantic": 226,
+          "space": 206
+        }
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.578288218309713,
+        "train_aux_loss": 1.3777920359515612,
+        "val_loss": 0.5294265321187045,
+        "val_acc": 0.7703349282296651,
+        "val_loc_acc": 0.5507708665603402,
+        "updates": 96,
+        "transforms": {
+          "joint": 180,
+          "original": 228,
+          "semantic": 208,
+          "space": 224
+        }
+      }
+    ],
+    "note": "2 epochs, one initialization; integration only, not comparable formal performance"
+  }
+}

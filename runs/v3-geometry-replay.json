@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "split_sha256": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+  "counts": {
+    "preserve": 2746,
+    "remap_then_joint": 2746,
+    "val": 500,
+    "test_expert": 300,
+    "ood_reset": 300
+  },
+  "new_expert_calls": 0
+}

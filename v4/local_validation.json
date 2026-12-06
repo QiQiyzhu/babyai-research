@@ -1,0 +1,146 @@
+{
+  "scope": "two-epoch real frozen expert data training and checkpoint reload; NOT simulator evaluation",
+  "records": [
+    {
+      "tag": "fusion-concat-joint-a0-m0-r0-f20-s0",
+      "n_train": 840,
+      "n_params": 129031,
+      "epochs": 2,
+      "val": {
+        "acc": 0.7070707070707071,
+        "loss": 0.6359858576253904,
+        "n": 1881,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "test_expert": {
+        "acc": 0.6815286624203821,
+        "loss": 0.6655166875893035,
+        "n": 1099,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "checkpoint_sha256": "89fd4fe9513e02c6938deb725035f5f08474d71a430405eadab64bbd85310f6c"
+    },
+    {
+      "tag": "fusion-film-joint-a0-m0-r0-f20-s0",
+      "n_train": 840,
+      "n_params": 133255,
+      "epochs": 2,
+      "val": {
+        "acc": 0.7272727272727273,
+        "loss": 0.6551725640061179,
+        "n": 1881,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "test_expert": {
+        "acc": 0.7224749772520473,
+        "loss": 0.6813869111856837,
+        "n": 1099,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "checkpoint_sha256": "bca704dcabd3130ac7b1d8ee4bbcde22d45f6588c807eccf419d18a4ce0793cb"
+    },
+    {
+      "tag": "fusion-attention-joint-a0-m0-r0-f20-s0",
+      "n_train": 840,
+      "n_params": 133255,
+      "epochs": 2,
+      "val": {
+        "acc": 0.7145135566188198,
+        "loss": 0.6273930380789287,
+        "n": 1881,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "test_expert": {
+        "acc": 0.6960873521383075,
+        "loss": 0.6632191915746382,
+        "n": 1099,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "checkpoint_sha256": "a7f83fe2b4f0a9b6d319bd7946ba44046f9765d0f241c0f04db95195b8522b80"
+    },
+    {
+      "tag": "strict-film-joint-a0-m0-r0-f20-s0",
+      "n_train": 549,
+      "n_params": 133255,
+      "epochs": 2,
+      "val": {
+        "acc": 0.7620279358510088,
+        "loss": 0.6602966300699912,
+        "n": 1933,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "test_expert": {
+        "acc": 0.7042766151046406,
+        "loss": 0.7251577958722241,
+        "n": 1099,
+        "loc_acc": null,
+        "loc_loss": null
+      },
+      "checkpoint_sha256": "0b10486cb7d9bed9d6b464ff39525b3f36ee8fffbfeb2f81b91d11d11dde54ce"
+    },
+    {
+      "tag": "strict-film-joint-a1-m1-r0-f20-s0",
+      "n_train": 549,
+      "n_params": 171761,
+      "epochs": 2,
+      "val": {
+        "acc": 0.7558199689601656,
+        "loss": 0.5856582771849891,
+        "n": 1933,
+        "loc_acc": 0.5395757889291257,
+        "loc_loss": 1.4961456125163686
+      },
+      "test_expert": {
+        "acc": 0.6942675159235668,
+        "loss": 0.6631361984794415,
+        "n": 1099,
+        "loc_acc": 0.4986351228389445,
+        "loc_loss": 1.4789464532298537
+      },
+      "checkpoint_sha256": "6782af002e5a037dc632178298917693f767944c3e55ed010f28cf3c89a7acc2"
+    },
+    {
+      "tag": "strict-film-joint-a1-m1-r1-f20-s0",
+      "n_train": 549,
+      "n_params": 171761,
+      "epochs": 2,
+      "val": {
+        "acc": 0.7330574236937403,
+        "loss": 0.6258057615514007,
+        "n": 1933,
+        "loc_acc": 0.520951888256596,
+        "loc_loss": 1.6005208449109625
+      },
+      "test_expert": {
+        "acc": 0.6951774340309372,
+        "loss": 0.7201876792178792,
+        "n": 1099,
+        "loc_acc": 0.48498635122838946,
+        "loc_loss": 1.6200603731552832
+      },
+      "checkpoint_sha256": "3e44ce5c87ad6d6ba5bd3637b0d69d2a682a0e0d3ece5bd3a103ef033b575d42"
+    }
+  ],
+  "tensor_checks": {
+    "status": "PASS",
+    "params": {
+      "concat": 129031,
+      "film": 133255,
+      "attention": 133255
+    },
+    "shared_init": true,
+    "attention_weights_and_gradients": true,
+    "original_film_equivalence": true,
+    "gru_reset_and_causal_prefix": true,
+    "scope": "tensor checks, not simulator integration"
+  },
+  "official_simulator_local": "unavailable; local smoke only",
+  "frozen_geometry_split_sha256": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908"
+}

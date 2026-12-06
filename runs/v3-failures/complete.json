@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "case": "1000065-same-type-wrong-color",
+      "frames": [
+        0,
+        2,
+        3,
+        36
+      ],
+      "policy_action_match": 36,
+      "steps": 36,
+      "success": false
+    },
+    {
+      "case": "1000107-same-color-wrong-type",
+      "frames": [
+        0,
+        2,
+        11,
+        36
+      ],
+      "policy_action_match": 36,
+      "steps": 36,
+      "success": false
+    },
+    {
+      "case": "1000086-never-visible",
+      "frames": [
+        0,
+        2,
+        3,
+        36
+      ],
+      "policy_action_match": 36,
+      "steps": 36,
+      "success": false
+    },
+    {
+      "case": "1000150-repeated-forward",
+      "frames": [
+        0,
+        1,
+        2,
+        36
+      ],
+      "policy_action_match": 36,
+      "steps": 36,
+      "success": false
+    },
+    {
+      "case": "1000030-wrong-both",
+      "frames": [
+        0,
+        2,
+        9,
+        36
+      ],
+      "policy_action_match": 36,
+      "steps": 36,
+      "success": false
+    }
+  ],
+  "new_expert_calls": 0,
+  "status": "COMPLETE"
+}

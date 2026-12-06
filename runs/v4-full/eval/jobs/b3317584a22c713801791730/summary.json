@@ -1,0 +1,125 @@
+{
+  "job": {
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/eval",
+    "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/train/records/fusion-attention-joint-a0-m0-r0-f50-s1.json",
+    "tag": "fusion-attention-joint-a0-m0-r0-f50-s1",
+    "config": {
+      "family": "fusion",
+      "variant": "attention",
+      "aug": "joint",
+      "aux": false,
+      "memory": false,
+      "reset_memory": false,
+      "fraction": 50,
+      "seed": 1
+    },
+    "checkpoint_sha256": "16192f225ef0f8c6efc4f6eaaa5912508fc7ef90ac11c0a9fe97ff4759bbe5b2",
+    "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/cases.json",
+    "cases_sha": "4c70c56889f6b02e76bc4c576031c4868404d85ece2aefa3279158793ef6ba7d",
+    "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+    "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+    "env": "s8n6",
+    "mode": "fresh",
+    "limit": 300
+  },
+  "raw_sha256": "ad8bf85616191f5b888dc99558f3b33380e9393b06802d06684ff92e14b0ab12",
+  "episodes": 300,
+  "metrics": {
+    "greedy": {
+      "n": 300,
+      "success": 0.73,
+      "mean_return": 0.671125,
+      "mean_steps": 21.466666666666665,
+      "median_success_steps": 5,
+      "mean_interventions": 0,
+      "intervention_rate": 0.0,
+      "timeouts": 81,
+      "alternating_failures": 49,
+      "visibility": {
+        "True": {
+          "n": 145,
+          "success": 0.8344827586206897
+        },
+        "False": {
+          "n": 155,
+          "success": 0.632258064516129
+        }
+      },
+      "mission_breakdown": {
+        "blue ball": {
+          "n": 17,
+          "success": 0.8235294117647058
+        },
+        "blue box": {
+          "n": 19,
+          "success": 0.7894736842105263
+        },
+        "blue key": {
+          "n": 14,
+          "success": 0.8571428571428571
+        },
+        "green ball": {
+          "n": 18,
+          "success": 0.6111111111111112
+        },
+        "green box": {
+          "n": 23,
+          "success": 0.6521739130434783
+        },
+        "green key": {
+          "n": 12,
+          "success": 0.8333333333333334
+        },
+        "grey ball": {
+          "n": 18,
+          "success": 0.7222222222222222
+        },
+        "grey box": {
+          "n": 16,
+          "success": 0.75
+        },
+        "grey key": {
+          "n": 10,
+          "success": 0.9
+        },
+        "purple ball": {
+          "n": 15,
+          "success": 0.6
+        },
+        "purple box": {
+          "n": 12,
+          "success": 0.8333333333333334
+        },
+        "purple key": {
+          "n": 25,
+          "success": 0.72
+        },
+        "red ball": {
+          "n": 20,
+          "success": 0.7
+        },
+        "red box": {
+          "n": 19,
+          "success": 0.7894736842105263
+        },
+        "red key": {
+          "n": 11,
+          "success": 0.8181818181818182
+        },
+        "yellow ball": {
+          "n": 21,
+          "success": 0.5714285714285714
+        },
+        "yellow box": {
+          "n": 15,
+          "success": 0.6666666666666666
+        },
+        "yellow key": {
+          "n": 15,
+          "success": 0.7333333333333333
+        }
+      }
+    }
+  },
+  "new_expert_calls": 0
+}

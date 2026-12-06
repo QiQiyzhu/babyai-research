@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE",
+  "profile": "full",
+  "stages": {
+    "selfcheck": {
+      "status": "PASS"
+    },
+    "smoke": {
+      "status": "PASS"
+    },
+    "freeze": {
+      "status": "PASS"
+    },
+    "train": {
+      "status": "PASS"
+    },
+    "evaluate": {
+      "status": "PASS"
+    }
+  },
+  "new_expert_calls": 0
+}

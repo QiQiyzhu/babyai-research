@@ -1,0 +1,4825 @@
+{
+  "fresh": {
+    "s6n3": [
+      17000000,
+      17000001,
+      17000002,
+      17000003,
+      17000004,
+      17000005,
+      17000006,
+      17000007,
+      17000008,
+      17000009,
+      17000010,
+      17000011,
+      17000012,
+      17000013,
+      17000014,
+      17000015,
+      17000016,
+      17000017,
+      17000018,
+      17000019,
+      17000020,
+      17000021,
+      17000022,
+      17000023,
+      17000024,
+      17000025,
+      17000026,
+      17000027,
+      17000028,
+      17000029,
+      17000030,
+      17000031,
+      17000032,
+      17000033,
+      17000034,
+      17000035,
+      17000036,
+      17000037,
+      17000038,
+      17000039,
+      17000040,
+      17000041,
+      17000042,
+      17000043,
+      17000044,
+      17000045,
+      17000046,
+      17000047,
+      17000048,
+      17000049,
+      17000050,
+      17000051,
+      17000052,
+      17000053,
+      17000054,
+      17000055,
+      17000056,
+      17000057,
+      17000058,
+      17000059,
+      17000060,
+      17000061,
+      17000062,
+      17000063,
+      17000064,
+      17000065,
+      17000066,
+      17000067,
+      17000068,
+      17000069,
+      17000070,
+      17000071,
+      17000072,
+      17000073,
+      17000074,
+      17000075,
+      17000076,
+      17000077,
+      17000078,
+      17000079,
+      17000080,
+      17000081,
+      17000082,
+      17000083,
+      17000084,
+      17000085,
+      17000086,
+      17000087,
+      17000088,
+      17000089,
+      17000090,
+      17000091,
+      17000092,
+      17000093,
+      17000094,
+      17000095,
+      17000096,
+      17000097,
+      17000098,
+      17000099,
+      17000100,
+      17000101,
+      17000102,
+      17000103,
+      17000104,
+      17000105,
+      17000106,
+      17000107,
+      17000108,
+      17000109,
+      17000110,
+      17000111,
+      17000112,
+      17000113,
+      17000114,
+      17000115,
+      17000116,
+      17000117,
+      17000118,
+      17000119,
+      17000120,
+      17000121,
+      17000122,
+      17000123,
+      17000124,
+      17000125,
+      17000126,
+      17000127,
+      17000128,
+      17000129,
+      17000130,
+      17000131,
+      17000132,
+      17000133,
+      17000134,
+      17000135,
+      17000136,
+      17000137,
+      17000138,
+      17000139,
+      17000140,
+      17000141,
+      17000142,
+      17000143,
+      17000144,
+      17000145,
+      17000146,
+      17000147,
+      17000148,
+      17000149,
+      17000150,
+      17000151,
+      17000152,
+      17000153,
+      17000154,
+      17000155,
+      17000156,
+      17000157,
+      17000158,
+      17000159,
+      17000160,
+      17000161,
+      17000162,
+      17000163,
+      17000164,
+      17000165,
+      17000166,
+      17000167,
+      17000168,
+      17000169,
+      17000170,
+      17000171,
+      17000172,
+      17000173,
+      17000174,
+      17000175,
+      17000176,
+      17000177,
+      17000178,
+      17000179,
+      17000180,
+      17000181,
+      17000182,
+      17000183,
+      17000184,
+      17000185,
+      17000186,
+      17000187,
+      17000188,
+      17000189,
+      17000190,
+      17000191,
+      17000192,
+      17000193,
+      17000194,
+      17000195,
+      17000196,
+      17000197,
+      17000198,
+      17000199,
+      17000200,
+      17000201,
+      17000202,
+      17000203,
+      17000204,
+      17000205,
+      17000206,
+      17000207,
+      17000208,
+      17000209,
+      17000210,
+      17000211,
+      17000212,
+      17000213,
+      17000214,
+      17000215,
+      17000216,
+      17000217,
+      17000218,
+      17000219,
+      17000220,
+      17000221,
+      17000222,
+      17000223,
+      17000224,
+      17000225,
+      17000226,
+      17000227,
+      17000228,
+      17000229,
+      17000230,
+      17000231,
+      17000232,
+      17000233,
+      17000234,
+      17000235,
+      17000236,
+      17000237,
+      17000238,
+      17000239,
+      17000240,
+      17000241,
+      17000242,
+      17000243,
+      17000244,
+      17000245,
+      17000246,
+      17000247,
+      17000248,
+      17000249,
+      17000250,
+      17000251,
+      17000252,
+      17000253,
+      17000254,
+      17000255,
+      17000256,
+      17000257,
+      17000258,
+      17000259,
+      17000260,
+      17000261,
+      17000262,
+      17000263,
+      17000264,
+      17000265,
+      17000266,
+      17000267,
+      17000268,
+      17000269,
+      17000270,
+      17000271,
+      17000272,
+      17000273,
+      17000274,
+      17000275,
+      17000276,
+      17000277,
+      17000278,
+      17000279,
+      17000280,
+      17000281,
+      17000282,
+      17000283,
+      17000284,
+      17000285,
+      17000286,
+      17000287,
+      17000288,
+      17000289,
+      17000290,
+      17000291,
+      17000292,
+      17000293,
+      17000294,
+      17000295,
+      17000296,
+      17000297,
+      17000298,
+      17000299
+    ],
+    "s7n4": [
+      17010000,
+      17010001,
+      17010002,
+      17010003,
+      17010004,
+      17010005,
+      17010006,
+      17010007,
+      17010008,
+      17010009,
+      17010010,
+      17010011,
+      17010012,
+      17010013,
+      17010014,
+      17010015,
+      17010016,
+      17010017,
+      17010018,
+      17010019,
+      17010020,
+      17010021,
+      17010022,
+      17010023,
+      17010024,
+      17010025,
+      17010026,
+      17010027,
+      17010028,
+      17010029,
+      17010030,
+      17010031,
+      17010032,
+      17010033,
+      17010034,
+      17010035,
+      17010036,
+      17010037,
+      17010038,
+      17010039,
+      17010040,
+      17010041,
+      17010042,
+      17010043,
+      17010044,
+      17010045,
+      17010046,
+      17010047,
+      17010048,
+      17010049,
+      17010050,
+      17010051,
+      17010052,
+      17010053,
+      17010054,
+      17010055,
+      17010056,
+      17010057,
+      17010058,
+      17010059,
+      17010060,
+      17010061,
+      17010062,
+      17010063,
+      17010064,
+      17010065,
+      17010066,
+      17010067,
+      17010068,
+      17010069,
+      17010070,
+      17010071,
+      17010072,
+      17010073,
+      17010074,
+      17010075,
+      17010076,
+      17010077,
+      17010078,
+      17010079,
+      17010080,
+      17010081,
+      17010082,
+      17010083,
+      17010084,
+      17010085,
+      17010086,
+      17010087,
+      17010088,
+      17010089,
+      17010090,
+      17010091,
+      17010092,
+      17010093,
+      17010094,
+      17010095,
+      17010096,
+      17010097,
+      17010098,
+      17010099,
+      17010100,
+      17010101,
+      17010102,
+      17010103,
+      17010104,
+      17010105,
+      17010106,
+      17010107,
+      17010108,
+      17010109,
+      17010110,
+      17010111,
+      17010112,
+      17010113,
+      17010114,
+      17010115,
+      17010116,
+      17010117,
+      17010118,
+      17010119,
+      17010120,
+      17010121,
+      17010122,
+      17010123,
+      17010124,
+      17010125,
+      17010126,
+      17010127,
+      17010128,
+      17010129,
+      17010130,
+      17010131,
+      17010132,
+      17010133,
+      17010134,
+      17010135,
+      17010136,
+      17010137,
+      17010138,
+      17010139,
+      17010140,
+      17010141,
+      17010142,
+      17010143,
+      17010144,
+      17010145,
+      17010146,
+      17010147,
+      17010148,
+      17010149,
+      17010150,
+      17010151,
+      17010152,
+      17010153,
+      17010154,
+      17010155,
+      17010156,
+      17010157,
+      17010158,
+      17010159,
+      17010160,
+      17010161,
+      17010162,
+      17010163,
+      17010164,
+      17010165,
+      17010166,
+      17010167,
+      17010168,
+      17010169,
+      17010170,
+      17010171,
+      17010172,
+      17010173,
+      17010174,
+      17010175,
+      17010176,
+      17010177,
+      17010178,
+      17010179,
+      17010180,
+      17010181,
+      17010182,
+      17010183,
+      17010184,
+      17010185,
+      17010186,
+      17010187,
+      17010188,
+      17010189,
+      17010190,
+      17010191,
+      17010192,
+      17010193,
+      17010194,
+      17010195,
+      17010196,
+      17010197,
+      17010198,
+      17010199,
+      17010200,
+      17010201,
+      17010202,
+      17010203,
+      17010204,
+      17010205,
+      17010206,
+      17010207,
+      17010208,
+      17010209,
+      17010210,
+      17010211,
+      17010212,
+      17010213,
+      17010214,
+      17010215,
+      17010216,
+      17010217,
+      17010218,
+      17010219,
+      17010220,
+      17010221,
+      17010222,
+      17010223,
+      17010224,
+      17010225,
+      17010226,
+      17010227,
+      17010228,
+      17010229,
+      17010230,
+      17010231,
+      17010232,
+      17010233,
+      17010234,
+      17010235,
+      17010236,
+      17010237,
+      17010238,
+      17010239,
+      17010240,
+      17010241,
+      17010242,
+      17010243,
+      17010244,
+      17010245,
+      17010246,
+      17010247,
+      17010248,
+      17010249,
+      17010250,
+      17010251,
+      17010252,
+      17010253,
+      17010254,
+      17010255,
+      17010256,
+      17010257,
+      17010258,
+      17010259,
+      17010260,
+      17010261,
+      17010262,
+      17010263,
+      17010264,
+      17010265,
+      17010266,
+      17010267,
+      17010268,
+      17010269,
+      17010270,
+      17010271,
+      17010272,
+      17010273,
+      17010274,
+      17010275,
+      17010276,
+      17010277,
+      17010278,
+      17010279,
+      17010280,
+      17010281,
+      17010282,
+      17010283,
+      17010284,
+      17010285,
+      17010286,
+      17010287,
+      17010288,
+      17010289,
+      17010290,
+      17010291,
+      17010292,
+      17010293,
+      17010294,
+      17010295,
+      17010296,
+      17010297,
+      17010298,
+      17010299
+    ],
+    "s8n6": [
+      17020000,
+      17020001,
+      17020002,
+      17020003,
+      17020004,
+      17020005,
+      17020006,
+      17020007,
+      17020008,
+      17020009,
+      17020010,
+      17020011,
+      17020012,
+      17020013,
+      17020014,
+      17020015,
+      17020016,
+      17020017,
+      17020018,
+      17020019,
+      17020020,
+      17020021,
+      17020022,
+      17020023,
+      17020024,
+      17020025,
+      17020026,
+      17020027,
+      17020028,
+      17020029,
+      17020030,
+      17020031,
+      17020032,
+      17020033,
+      17020034,
+      17020035,
+      17020036,
+      17020037,
+      17020038,
+      17020039,
+      17020040,
+      17020041,
+      17020042,
+      17020043,
+      17020044,
+      17020045,
+      17020046,
+      17020047,
+      17020048,
+      17020049,
+      17020050,
+      17020051,
+      17020052,
+      17020053,
+      17020054,
+      17020055,
+      17020056,
+      17020057,
+      17020058,
+      17020059,
+      17020060,
+      17020061,
+      17020062,
+      17020063,
+      17020064,
+      17020065,
+      17020066,
+      17020067,
+      17020068,
+      17020069,
+      17020070,
+      17020071,
+      17020072,
+      17020073,
+      17020074,
+      17020075,
+      17020076,
+      17020077,
+      17020078,
+      17020079,
+      17020080,
+      17020081,
+      17020082,
+      17020083,
+      17020084,
+      17020085,
+      17020086,
+      17020087,
+      17020088,
+      17020089,
+      17020090,
+      17020091,
+      17020092,
+      17020093,
+      17020094,
+      17020095,
+      17020096,
+      17020097,
+      17020098,
+      17020099,
+      17020100,
+      17020101,
+      17020102,
+      17020103,
+      17020104,
+      17020105,
+      17020106,
+      17020107,
+      17020108,
+      17020109,
+      17020110,
+      17020111,
+      17020112,
+      17020113,
+      17020114,
+      17020115,
+      17020116,
+      17020117,
+      17020118,
+      17020119,
+      17020120,
+      17020121,
+      17020122,
+      17020123,
+      17020124,
+      17020125,
+      17020126,
+      17020127,
+      17020128,
+      17020129,
+      17020130,
+      17020131,
+      17020132,
+      17020133,
+      17020134,
+      17020135,
+      17020136,
+      17020137,
+      17020138,
+      17020139,
+      17020140,
+      17020141,
+      17020142,
+      17020143,
+      17020144,
+      17020145,
+      17020146,
+      17020147,
+      17020148,
+      17020149,
+      17020150,
+      17020151,
+      17020152,
+      17020153,
+      17020154,
+      17020155,
+      17020156,
+      17020157,
+      17020158,
+      17020159,
+      17020160,
+      17020161,
+      17020162,
+      17020163,
+      17020164,
+      17020165,
+      17020166,
+      17020167,
+      17020168,
+      17020169,
+      17020170,
+      17020171,
+      17020172,
+      17020173,
+      17020174,
+      17020175,
+      17020176,
+      17020177,
+      17020178,
+      17020179,
+      17020180,
+      17020181,
+      17020182,
+      17020183,
+      17020184,
+      17020185,
+      17020186,
+      17020187,
+      17020188,
+      17020189,
+      17020190,
+      17020191,
+      17020192,
+      17020193,
+      17020194,
+      17020195,
+      17020196,
+      17020197,
+      17020198,
+      17020199,
+      17020200,
+      17020201,
+      17020202,
+      17020203,
+      17020204,
+      17020205,
+      17020206,
+      17020207,
+      17020208,
+      17020209,
+      17020210,
+      17020211,
+      17020212,
+      17020213,
+      17020214,
+      17020215,
+      17020216,
+      17020217,
+      17020218,
+      17020219,
+      17020220,
+      17020221,
+      17020222,
+      17020223,
+      17020224,
+      17020225,
+      17020226,
+      17020227,
+      17020228,
+      17020229,
+      17020230,
+      17020231,
+      17020232,
+      17020233,
+      17020234,
+      17020235,
+      17020236,
+      17020237,
+      17020238,
+      17020239,
+      17020240,
+      17020241,
+      17020242,
+      17020243,
+      17020244,
+      17020245,
+      17020246,
+      17020247,
+      17020248,
+      17020249,
+      17020250,
+      17020251,
+      17020252,
+      17020253,
+      17020254,
+      17020255,
+      17020256,
+      17020257,
+      17020258,
+      17020259,
+      17020260,
+      17020261,
+      17020262,
+      17020263,
+      17020264,
+      17020265,
+      17020266,
+      17020267,
+      17020268,
+      17020269,
+      17020270,
+      17020271,
+      17020272,
+      17020273,
+      17020274,
+      17020275,
+      17020276,
+      17020277,
+      17020278,
+      17020279,
+      17020280,
+      17020281,
+      17020282,
+      17020283,
+      17020284,
+      17020285,
+      17020286,
+      17020287,
+      17020288,
+      17020289,
+      17020290,
+      17020291,
+      17020292,
+      17020293,
+      17020294,
+      17020295,
+      17020296,
+      17020297,
+      17020298,
+      17020299
+    ]
+  },
+  "strict_old": [
+    {
+      "seed": 8408189,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "96573fa31ac9601647cf8e55f25369797114df4b53f2c0babe3366fb066f645c"
+    },
+    {
+      "seed": 8419719,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "f6e284b45d9688d1512c0c374c52ffca7d4b6fc3bf94c093af6f56c3657bb919"
+    },
+    {
+      "seed": 8418034,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "fe06daf840d92a361df7096253ea9f660ade305f8eb60d01e256e50a54031205"
+    },
+    {
+      "seed": 8404965,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "b3bf1e43786316e944aa10d6186cce088e13afad8f4b9c38e7c5a0a68becedf1"
+    },
+    {
+      "seed": 8413559,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "1ac68ab732cedf8749614a3736acb10c54888dba7966900a40f0d0036a8aa04d"
+    },
+    {
+      "seed": 8414502,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "0d9ec5956e326bda22e1f43f2d7a3c67d9fd03be7ae15549c30ee632156b8a9d"
+    },
+    {
+      "seed": 8403740,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "c9e975c289e59929df63950604a8116b1c3207f2235bdd49f25009db586652f8"
+    },
+    {
+      "seed": 8419767,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "799e57d4b6b022d8b94eaaf21690be8aa719f95ed13edc511ebf98c771662ca6"
+    },
+    {
+      "seed": 8405391,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "9a2b774c8b03d87bf1dcea9335979355e4f529c85f93ff7279c13d1ec0ea963a"
+    },
+    {
+      "seed": 8421504,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "ef984753cd465f8a9e226b6f6bf3fb08a7ebc052a09772fb4b2379ad3b02961f"
+    },
+    {
+      "seed": 8401811,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "1fa304d17a8b6319105fb5d5a1d08d94fcb3554cab7593de4e5fc97263b86f81"
+    },
+    {
+      "seed": 8406277,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "8ca2dcb8f55088e36f50a4c99850078ad785d6e1c8cd53e014c66bdae3479176"
+    },
+    {
+      "seed": 8402510,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "10f579638b6b502672415ab4d179a702f9b1881afabed828d3dd070ad750bc28"
+    },
+    {
+      "seed": 8420968,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "3d754a5a4d80bb9ddf21f99c21fd7072d6e82be94c0d70bc4bf7ae724acf75ea"
+    },
+    {
+      "seed": 8414905,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "8897f5bb4c84fa7ae399b15feacc1bdc738a598dc5994261b624d478e7a231c7"
+    },
+    {
+      "seed": 8408853,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "ceee9468915690cd860d4fe91349865a1bf1f5360c4c85fe44398bfc628d5ac6"
+    },
+    {
+      "seed": 8400114,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "6644b2da742de0a779ae6600a75a14757f2224e13c50a1593c0af9b648085d81"
+    },
+    {
+      "seed": 8412066,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "1dbe15ff5966bca6cc6b9f111628bd225d3056b9b854785e955931d6ada877a9"
+    },
+    {
+      "seed": 8416290,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "028510ce788d9231caf580ae91c760f45e95ed15d445d46ac656bb83d837e2f3"
+    },
+    {
+      "seed": 8409037,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "46488fa1cd0187395ccb3304943681e0e70edebb2614612e1559c15f881166aa"
+    },
+    {
+      "seed": 8422472,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "5b7c6cd3e1262c39f652a0a2bef46a40ea9b70c1834979ae97fe968ffd6d155f"
+    },
+    {
+      "seed": 8420429,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "4ec706592c6968fdeea9ce322218a18b3599c6fce32d8c2c970b2970445647ae"
+    },
+    {
+      "seed": 8401706,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "3aeb3ef077761528339f6046b14262be11ad17e0e81da6a0246d6d4f3aa563c0"
+    },
+    {
+      "seed": 8421775,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "b54361a5c040797151247fff2283dcabc4e939517917c8effe2bbd3f68e4c290"
+    },
+    {
+      "seed": 8409374,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "fd238454bc3ac09ff6e0ad9f8bec06d4847819502ce409042ad18d7bdf9e6ca9"
+    },
+    {
+      "seed": 8408538,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "912aa0bfb0d8263418a8a3ea39ed1553415d50651a1a5455b27143541bcd9ad6"
+    },
+    {
+      "seed": 8402304,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "17fb81109cbaaa037e794f1f2a81c9376f0e531facf11ea75d1cf257951ad951"
+    },
+    {
+      "seed": 8408793,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "974e6ef8729b77c969998793a0eb293e351ae2b7512f6eb9215947bbc866e175"
+    },
+    {
+      "seed": 8413711,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "a91918a7dbd8be8d6d30d082746c425bb0c24faa604e6ff709a2d506976f50e2"
+    },
+    {
+      "seed": 8407211,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "6a406c943b609394716c63a119d133baec41328ff39e7923ade6e67488a9a745"
+    },
+    {
+      "seed": 8402718,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "77c1770ea8038c540df9e4c961c9935b7524dadafc4b3e0d1220b7b1212d259a"
+    },
+    {
+      "seed": 8410156,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "7d8bd0d99190d1ab5d160b22e48d89f18cd1848c6aa182c73b3800b1c81d80cf"
+    },
+    {
+      "seed": 8404515,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "c54c6cbcd94028fbbe53c61edb40319cf0f5f2ff755ae2511d0faf64da36411e"
+    },
+    {
+      "seed": 8407765,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "c0de38322f471dfc2bef639b04203007a0ea8179c41b621f96fc1cffecf3f1a6"
+    },
+    {
+      "seed": 8406826,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "0625374bbb2979eabed3c4f8e415c1fbc06e105127cbd453089dcfce994f3676"
+    },
+    {
+      "seed": 8410643,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "9efffe115bbb3aaa9cba79e27c235f9a09abfd9fb60e92e8e79dea07f2090652"
+    },
+    {
+      "seed": 8422009,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "c22a0fd26cc804da3a7770013b84fc78c5e9fc36ad0b4188b17ec8fc286e1906"
+    },
+    {
+      "seed": 8406738,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "d782e7b5edb57b6afd56181ca336e7c218824cb03d71be80d39c218031567211"
+    },
+    {
+      "seed": 8407897,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "18c25871eb04f38d288db7a54d6c74093b0aa0fdbb7d8fca2808218ec0eb97a6"
+    },
+    {
+      "seed": 8413946,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "8ff403ea273a684d90e51c3dc25b13ea629020e1d79fdeae77d2b594ac095f6b"
+    },
+    {
+      "seed": 8409782,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "273cdfc4fcfe03f088985174ec48c24885e141b1d579a3d4a447c2a500b2972d"
+    },
+    {
+      "seed": 8402132,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "7b1536088a08a25a1efb662bdebc7e41ee4fa321b51f82c2e5dd9cbddc762cb6"
+    },
+    {
+      "seed": 8405002,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "50ccf3b657aa60dc069bc46061a0048d9236ab96b8827c5993cca92632b6ebb3"
+    },
+    {
+      "seed": 8413814,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "2e35c7087cfe34d3edf772c1165bd0464b6724f88cefc1ceed99823bfef9311d"
+    },
+    {
+      "seed": 8405831,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "40a2d47428275801ebec12f2840f5664b4549ec8b519446c709a5a1dd983451d"
+    },
+    {
+      "seed": 8400759,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "cfd476d5b6d8718d2bd35d9faf37e08f3920322d2534d0ae01aae45393f43c4f"
+    },
+    {
+      "seed": 8404378,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "0a6e747df8c46fd2b21772361431413b8665473d957e0665468334f1e993493a"
+    },
+    {
+      "seed": 8420309,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "b1d568c995393cc1da4a60fb09814b290b7e34d35024964d7a90a02f41f0df0c"
+    },
+    {
+      "seed": 8407003,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "763077f53cdcd0e1e2c5c2a2c94968834bf4c051c8d775c84089da96341ee673"
+    },
+    {
+      "seed": 8423049,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "19636fa73b1648a82026ebf21842567c6571b30339f2d732006f5fade76fb12d"
+    },
+    {
+      "seed": 8406640,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "fd4945961009b1d66fc75b5843c686c61b5ecae1686c9a2fc32bd2467ba77718"
+    },
+    {
+      "seed": 8411966,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "8855cc03453b1b054b829e798e25601f05c7dc3129bbe9fc59b6102ec1d77842"
+    },
+    {
+      "seed": 8400933,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "56d18ceb41888c91d4f219eff41d7219b6a921cc1f6aa995bf7d9d881a8f9e7b"
+    },
+    {
+      "seed": 8410637,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "e2924ddc761772fcc0e28306df5503a78cd21d735e8844a63a4d13022b7e0a76"
+    },
+    {
+      "seed": 8402584,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "f84565fa8aa9dc4d59da78cd3cc4aeb5d1361394808360b6c375b32303b9db80"
+    },
+    {
+      "seed": 8410931,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "1a0cf1ec8b19ed62835d37b3e0e5c354bc1a9f6bafb0630e458de9eab3af4123"
+    },
+    {
+      "seed": 8404331,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "f6475f71c96e1b09da014d8d66ec766aecf96ef876d3f3d205833f45de1b2a7f"
+    },
+    {
+      "seed": 8401195,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "850a8f484dd14ca9a5f0404ee7c79fea35eea7d5cd53fce060f96848e6ffdaef"
+    },
+    {
+      "seed": 8406369,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "fe81d9e4c57861fb3f433f3896462a18afc8b8988f726668c37eed87fdfa5ca2"
+    },
+    {
+      "seed": 8408222,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "a6795dbab248ebc08b94447e80ff72fee8afa5ee2ee781f48452d7285b9c6c78"
+    },
+    {
+      "seed": 8422978,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "50aa0886c4fcbc04549df418b37d0c1aa67defc302b5d865f93bdfc6d5800e99"
+    },
+    {
+      "seed": 8416503,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "2150f12c0aa553f14f8c38fde61f58fa7ba11355d26e333f7f30f2f8350000aa"
+    },
+    {
+      "seed": 8421822,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "eba1551e92b5a7ab7d5ce53d032306ec41751981a65568d25dffae97d72baa24"
+    },
+    {
+      "seed": 8404720,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "1822d7c9b3d31a55dfd7dc65f4958fe12a7b62565e64a87f531dfbaed9b5146e"
+    },
+    {
+      "seed": 8406524,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "607440b01e95bae3d422efb8a1de9c9e6fa3e8ae451e42e9131ae1db3edf582d"
+    },
+    {
+      "seed": 8411746,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "a537652212e150221e46bef3c9fd35e63cc368a871b5f8a1129776385f981f61"
+    },
+    {
+      "seed": 8415135,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "680bb0ed922a458d38af6400c6523b53c6e462b2d574de3220247494e226e966"
+    },
+    {
+      "seed": 8421200,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "7c8ee1cf4970aed81a9abf6d5dcf6c1e2c0493fd1189ea57b4be4d47bd087f05"
+    },
+    {
+      "seed": 8414186,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "3a1bacb441c636bea384a33ce3814315a5abec2081670212ed82ef4b8507990d"
+    },
+    {
+      "seed": 8415000,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "3c22e95e92730b366f0b9b86e53f0e677466edbdcf966a6ef90a7b12c2feb4f8"
+    },
+    {
+      "seed": 8407157,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "4379a8638b61c4852514d99d6cf805bab7c62035d9e7624245eb41365b8eb61b"
+    },
+    {
+      "seed": 8406939,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "13ace2910908c3cc1d86c5d8e5c6ff0007b05726a2e96e0c1e28fdbb0ddbe845"
+    },
+    {
+      "seed": 8406013,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "97be60fb5b321678b9e1e9a5b8e46ae450a2b6785802a8f2f6b06805388f9315"
+    },
+    {
+      "seed": 8410116,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "e868087f96cadbd845bf453d095e4490bc4318d1981631c6571278115b964fe5"
+    },
+    {
+      "seed": 8416974,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "91cd8d25bf8b46ce600c5fe5504a6167f4d0288323339c3abc0b26aa8e7843f0"
+    },
+    {
+      "seed": 8405761,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "7182fb8ed2bb64d3b1e53d724d1ee2cc58eaddc3c4840321e0e5ff6b388053bf"
+    },
+    {
+      "seed": 8414776,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "30c146cbc40c6e1262a233ee880f14fcfc9dc6c453406c4c92baaf26613ff0b4"
+    },
+    {
+      "seed": 8406990,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "371114b5ed4f70ef4aa8c1e3196263373229364ef090bfad5ffccc5bc8c54e01"
+    },
+    {
+      "seed": 8400533,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "38ba0132e0772719f8b8ba352fcafb4e19aa9c79edcfecd3cc1361451ee87995"
+    },
+    {
+      "seed": 8406968,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "4ed541ef1304b182319c5d20ec5211a33defddb4151c71e06ebce39eb0d4eb17"
+    },
+    {
+      "seed": 8408281,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "ab005fb01a408177e9a121f4edc7dcbe2b1f038ecdfe04d86840da1bee378a8a"
+    },
+    {
+      "seed": 8401900,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "2fa39b0c8db2a7ce70f822d63557a7f6d8756a8d0c56dee482b4cad82e274665"
+    },
+    {
+      "seed": 8422001,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "e05ea16bb58d48ac508b922c5c31cb3819f55ff694ffb78f0bb122cdced32a46"
+    },
+    {
+      "seed": 8422993,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "15c2ad29c2d1dff487bf1f5b653ffe27504c5a98df7722fe2f156e0cee523b63"
+    },
+    {
+      "seed": 8406919,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "786303fff0fe480800cea025bf723c270ea6424dbfbcad6e888a332d0af9a5ef"
+    },
+    {
+      "seed": 8413647,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "e65d460456ae640c36718e68dd0f4edd58d11fae70a2506f82137f1ac45c199c"
+    },
+    {
+      "seed": 8417394,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "6b08d798c5541ac7c568fb883ebe9d28d80ab15e964b7868cde5d0373e4317c3"
+    },
+    {
+      "seed": 8401514,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "c683ecce897a9fc9d843d364bd7c27dc94fa7e94b8578f3d2422dee0976e0934"
+    },
+    {
+      "seed": 8412965,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "35d7900d9af4265c676535b4fbbc15546afe314f91e6853a75d4e232f2ed1bd8"
+    },
+    {
+      "seed": 8415154,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "d2604256b3a748faa724459bb7b0b48d2aca03e3aa13bae5ffb1da4312184a75"
+    },
+    {
+      "seed": 8409327,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "a3bc04a57530d812cdf1715afea2d00e6c596ee0620a374bf00aa2fcf23f03c7"
+    },
+    {
+      "seed": 8409723,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "ec21497b8fdc51414433ca0b55a2669f9e12b12e903c035df8e9f18015dfe10a"
+    },
+    {
+      "seed": 8403011,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "6d589b99f6ca96ea116a3ff444d777787c2103e3389c687bd8c9c77589abb4e6"
+    },
+    {
+      "seed": 8405925,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "d719234a5a59f08d6b464590a831c9959bb5e2cb5b6a72ec9675c236214c3e35"
+    },
+    {
+      "seed": 8401751,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "c2fb3430f50bb8cb9541f0a6ca0f974fe4a74c61299b08028b940b127033ec1c"
+    },
+    {
+      "seed": 8402998,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "970164893d3bff23efa8e9cb2043f47f9439383eb7a038844d28f3d4c06105de"
+    },
+    {
+      "seed": 8417646,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "3303d6949d2718a24f02f51b56defbb0e46519847f86729c4ae26e948c53b792"
+    },
+    {
+      "seed": 8405975,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "9d0f8e05e4db4ca7cfd208f0a99c19d8a6e3b6f11ca0337f54ea2237610f273e"
+    },
+    {
+      "seed": 8422408,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "ac996966aae206258179b0a90d95d1c6898ecd4f2c9f3555653bcc593f1d52a4"
+    },
+    {
+      "seed": 8416259,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "78ee4d9270a1e9cd0718a74bd0e2eb5df83b23e4789b48a875b26a39ed48cc02"
+    },
+    {
+      "seed": 8408149,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "f79590c707e0266bb3bf12c7865e2915c63085c309bc1cc534f0fa373d03d113"
+    },
+    {
+      "seed": 8404028,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "0dd77ca8179b61f1d84ae53f12a8d56f1b8a055c278f2881623d0c0b467a1890"
+    },
+    {
+      "seed": 8409843,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "469943ced873b0f95c0c37ab45e2cccae24c4cccd5de5f49578b45ad8a0acb4e"
+    },
+    {
+      "seed": 8418539,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "907680b53a49b2f4f6aed1ed67fc96dd8ca778c36e8305bd33c9f0925714b7bb"
+    },
+    {
+      "seed": 8403581,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "36973f0f271a2f6056ad8a587b4fc69f27626dcb1b4d3260762829b58f41bacf"
+    },
+    {
+      "seed": 8416217,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "fdc96f25dc141cdd3d46ddc9f5b95b559c52ed5b4ba51fd7ee36f699d5fc4c18"
+    },
+    {
+      "seed": 8423969,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "2f6ef7614a350d7e208924b88507944732cea6c67fae5d4f659ffb4dd0277b66"
+    },
+    {
+      "seed": 8405177,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "c594727601a48249a81076eaf44a676b8c67bf4492cf51ac8126593f7480ea41"
+    },
+    {
+      "seed": 8403020,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "6a81f3d3c9cd7e3a06fe06cc48041704612690e1b32219ab3eac9b3f4cf1c6a6"
+    },
+    {
+      "seed": 8416019,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "4b1910e23284691db850ac390df32341904aa74cb1113b0d196eda2c42cc85d4"
+    },
+    {
+      "seed": 8412227,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "db826eeb1676e5505d04439faaea113fa1a32b5a324f778a3b01c136b3ad9dda"
+    },
+    {
+      "seed": 8400412,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "1c38b4ef2bca3b928a428c14ef4151718bc429b5a5ea6275a50bb3d8547a0fb3"
+    },
+    {
+      "seed": 8415645,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "a4549dd26bd3793a49baa3835a15bba149bb91e575da373890eed13f05e95bc7"
+    },
+    {
+      "seed": 8404050,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "847a8e7309af9f5b00547d3fd6df0303564df317574ada3a5874f5b8018c4a9f"
+    },
+    {
+      "seed": 8418705,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "dc23ca2abeb7ed6b1c24ac33c854252ced334b1d68f672f67bf7829dbe4fbeb1"
+    },
+    {
+      "seed": 8409078,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "b5a12b95c2c5497af5569d00141ec0222b702e7839d557a6613ad6b393d7fda6"
+    },
+    {
+      "seed": 8414447,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "9d54ec433a641de4e20864c19c0bca45bc46114880dbd0b9baa922a25a150985"
+    },
+    {
+      "seed": 8409776,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "89b2580c79430129690afefad22d6643cce36af10bacbf8c513c7f0843656f55"
+    },
+    {
+      "seed": 8400924,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "fd371ee27cd887696dc7e7cb6ca94ef748a86d33d3cf61080528e0b1376dca0f"
+    },
+    {
+      "seed": 8408573,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "649af57ae3eebfd1e25f844e8748e0ef22e74a31dccdd47e907b0d00efd74bf0"
+    },
+    {
+      "seed": 8401801,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "9c1a5d6daa0bcefc3fefd6cb97bc4de92b5965ee76849b1386fafe4a710ea37f"
+    },
+    {
+      "seed": 8421237,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "739694bef40efb365ee94ff8fbb50185a7738badc2b3d721930e953afb53ad59"
+    },
+    {
+      "seed": 8403864,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "8b9254906953f2208a4828fea878a55eb472a4a6a7420d064f4d5f191900864d"
+    },
+    {
+      "seed": 8406597,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "03c547f72b769271b8c2f89983c2e8a61822ea23c8f696698ffdc99865c93cd5"
+    },
+    {
+      "seed": 8411185,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "8835a626cb3e0d7287c5117021d659d10850030ad4e9454ba3c02fda44a52fd0"
+    },
+    {
+      "seed": 8401724,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "063bd9788aafa80ba2cb979a9c0153974b1614450abd255e790ab4abe3311374"
+    },
+    {
+      "seed": 8412524,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "e9cceabe1a949dd0274355a3936d1745c5e89b2ac50f50bc89bdfd5e45d01f2e"
+    },
+    {
+      "seed": 8422700,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "a416d72467feba24d08412e4525572d95213d0b142fea1dfbc7789845c63e4dd"
+    },
+    {
+      "seed": 8423778,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "a54319d4560d0ca66fff681ec742e91ec824c45022a250491d563613d51a3639"
+    },
+    {
+      "seed": 8417094,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "c0b86f1de7723800afb2f85f978c78718875a6a36f7382b1526b37ad8a17d956"
+    },
+    {
+      "seed": 8403007,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "0febe0ecfe82a48de74a377457a731fad202870697e9da64c3ab76b9a62f7764"
+    },
+    {
+      "seed": 8405285,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "4818f2c2b18a458a943e1399f51a172baddb4e5d155e469618e7049fc2f1101f"
+    },
+    {
+      "seed": 8402282,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "3ba7f3da848a71e8195975c78b010a587c7c102f8c40456cf41aef17b78ddc6b"
+    },
+    {
+      "seed": 8406161,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "0703e8dafd1b4f43fe36436c1cdde22c9153d1f53b990baabe9458804fb758db"
+    },
+    {
+      "seed": 8406131,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "418fa0a27a924bdc477a34ed90219c6e3a34168a276bfea9c8b4e060a85ac608"
+    },
+    {
+      "seed": 8411189,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "96645799a7dd5f7129a8e8aac34b54b280b62c87391f399dd2ca99a880adce52"
+    },
+    {
+      "seed": 8411446,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "31174847274697efd2375e6e835a030f03cfdbb18cee4842b20edc0704c01be6"
+    },
+    {
+      "seed": 8401538,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "95903e3fe681d704a6a37308669c60a86fdc27d92309c9bf092ef2958b119e2b"
+    },
+    {
+      "seed": 8404777,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "71e7cf23f2c88cd4fc2079425031e847462f661eb0bd813074684c53107668d3"
+    },
+    {
+      "seed": 8414976,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "cc6d4711259846ca7c130b50069fd8b10ee9b10b926972125123fde9e36db311"
+    },
+    {
+      "seed": 8413319,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "4063854fec6ba5865f58d6bf3fa6688b5bfa626959354a3b9a112acf0888f1ab"
+    },
+    {
+      "seed": 8410873,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "7b7b0f8722af9aa144fdda0526043b2ecdb8571a8051090a9642bbf80958e9f7"
+    },
+    {
+      "seed": 8406662,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "48abd3f521088224807a5056564866d60e4e14b4aa60bc820a5f47ea913336d3"
+    },
+    {
+      "seed": 8417634,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "1b7f268b39f9714e6384043ef3ba09f3d93aed784f4fbd425a6080e96f241609"
+    },
+    {
+      "seed": 8409816,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "80df4f08c7ae821e93d7e04440c8931e77845f62df1a83d5a9ff670bafb20e02"
+    },
+    {
+      "seed": 8404265,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "afe94874be580a1ce753e29bc58a9e0f4542adc9ddb4bf779561b46de59071b3"
+    },
+    {
+      "seed": 8411723,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "4694b4fd74a05906bde56df45ff8421abd9c2219f991d2e9ade4e4c3526a0c32"
+    },
+    {
+      "seed": 8402706,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "bacb224ee7d85ec79676732f176394bdd467c70f84d49aad51f171c55ea493a7"
+    },
+    {
+      "seed": 8415121,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "9d9f26ab4448de436f597f102c012065a639bbbc49703506812310a061fa4dbb"
+    },
+    {
+      "seed": 8418426,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "f86102aac3ed682aecaffd7521813746a236c56e9610a4a80330b60c804852f8"
+    },
+    {
+      "seed": 8403856,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "aa53c1a6646c72be98eddfd54a15ff5f98bec58930f807fd823c703fd5b0b5ec"
+    },
+    {
+      "seed": 8417324,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "52f3fb266313a97f14c33f149840670db6e7b0d636fe106f6e2eb94a4274574c"
+    },
+    {
+      "seed": 8413164,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "4ebb89bda3d34825c4e287ae1141d0dc3221a803f7ccd8effffe99c3f515818d"
+    },
+    {
+      "seed": 8407214,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "75b9c28944d65ecef7561e272395c9fa7c7118f22096882414bf089f53171cc7"
+    },
+    {
+      "seed": 8421235,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "e2b9ae78e14fd960af13b45165f269e64d535d03e7b1f2dd99d660ab66c0cf2b"
+    },
+    {
+      "seed": 8412585,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "33e61e73884bdea08349e74d7dc31954e24f77b25a1e90161196375797de4cc5"
+    },
+    {
+      "seed": 8406658,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "4fa0a24d7799c63b327ee4c57327fc42257676b08206d9d36269e5d12c061a0f"
+    },
+    {
+      "seed": 8403395,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "bad303b0e542959e762261b9289a6d3c09ccc43f9b3c3a3933d1673fd455c55c"
+    },
+    {
+      "seed": 8417338,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "65684c04870f5f3a2bf4999d854993cf67f42965e1849d3c004c16ca523846e3"
+    },
+    {
+      "seed": 8411175,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "76f6623228a6989093287ab908feaa56dc6ecb1e77cdf425f5b2193c908a890e"
+    },
+    {
+      "seed": 8411103,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "9adef43d8926c264d7212d690502982e972450d4198b8c5fdeeeb88015311ecd"
+    },
+    {
+      "seed": 8412200,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "afe0790ff27afddbf25b4d1ba8fed4487178dbde9c6051aa952e4e7406565b17"
+    },
+    {
+      "seed": 8408078,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "ba75f5af557dc67ddfa022bab30dd6310bd2e572c99b59bc37ae41a1fc9f1c2b"
+    },
+    {
+      "seed": 8406307,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "219db29bf7d71653aa4613bbc434edd673908188c13145564b694fed6dffc9f7"
+    },
+    {
+      "seed": 8406326,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "2583e644471b4b57ea4e0cbc0482d007e03d9b4df18d1f2632a644707e80dbdc"
+    },
+    {
+      "seed": 8405541,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "a1ce2bb4d0909adc7a0fa05c4728d7475f64a829767b6582a22e82cfd4764e0c"
+    },
+    {
+      "seed": 8401340,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "67a18ed4bb5e6cf46b4bb15d7f53a4f2aa73355a6cf7a2c0f35cc44b30982b46"
+    },
+    {
+      "seed": 8400325,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "662ed22a00bb54757aa891d65bebc8630102ee643fae6d6eb0461d5bb0d466c9"
+    },
+    {
+      "seed": 8423135,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "d0afb4749e41c77a8a472ab95e9955fd7e4e265cc89efb6474a45395164c8869"
+    },
+    {
+      "seed": 8413268,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "152f4df39266496f013c56ae90c50f9fa7f846301c5dec5e8011a05ae995daa7"
+    },
+    {
+      "seed": 8404258,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "2ece4046b13fa74e04c7b6485cd1e4e2fba125cb8a5aa185dc90da135b43cc47"
+    },
+    {
+      "seed": 8410268,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "fcd7d1029c331e25b3e22c2597fcb89c884f662e7efc6db4a9af7fa21048b8f8"
+    },
+    {
+      "seed": 8405600,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "ba352413bd9e8f612ea5695dd96e68a19518ee9dbcb8ee9e78802e5d97734658"
+    },
+    {
+      "seed": 8406362,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "9be8a9a11ff6025922dfcb9826a06799342a51400a48386360551690c5876fb2"
+    },
+    {
+      "seed": 8403823,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "e342a9da91f831a0d12e0513741b8e3a138ff1efbf03f5c239f6d204c9e16f4a"
+    },
+    {
+      "seed": 8400060,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "980c9875db62062d585c132a21d6a6c8e3c620e13dd5c983a15e833965c123ea"
+    },
+    {
+      "seed": 8412980,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "0a3f00d8be09ca6250c833fad6b7a2a9c2af8a2fd7958cb288052d95e2d52bfe"
+    },
+    {
+      "seed": 8411744,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "a158041cb730f7c29bb5de33f67b207eaed261080302254175edf8ee9c23c767"
+    },
+    {
+      "seed": 8411651,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "2186c9484b4d2ef65fb206560ba95cdd1de907b9f617315721e75a0c61425f82"
+    },
+    {
+      "seed": 8405681,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "ff47dd3654fb0604c7331cb665266c4a4fdc1e8b5f4c0d699a2f5b710c1459ec"
+    },
+    {
+      "seed": 8414950,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "ccebbb0e0213d158eea13f64dd23c87169dde6f8796b87546814f87afd015ea8"
+    },
+    {
+      "seed": 8408177,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "146282ad98d26d736c0002cb3aaf01727506a765f8dd5ec27162aabd3a0abc0f"
+    },
+    {
+      "seed": 8405432,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "cbb81c0d309f79c00c582c6de9912a3dcfbfc9de9de5515845ee798b1db13126"
+    },
+    {
+      "seed": 8421837,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "69ec2055e570f3405a7734b42b718e0f056302e07fa766c76c4e3adf796d9c05"
+    },
+    {
+      "seed": 8409812,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "0a44caea742a9bf6db54ec9674a34d9df6085b592d84a16bf7ecd785ebe5788d"
+    },
+    {
+      "seed": 8421201,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "ac9c7b89fa64478c09b6a9a313ddd459358b72647d9782cf367936f818f9973f"
+    },
+    {
+      "seed": 8418970,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "8c9e0b6f61a6cc39fcce15464b185a976e142a3c9d5a3517c27d241e11df5323"
+    },
+    {
+      "seed": 8400845,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "15e04f4b877cab7977bd33f6cdc04f2ad187b137a9ffabda80543140da53ec11"
+    },
+    {
+      "seed": 8410071,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "231f6d3290c55a8018248a470805e164e78529446b846e0fa615d89c78dcb045"
+    },
+    {
+      "seed": 8402300,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "917244dd135fe9491e93c17f143eadf3b1678cc5c5c63a3d5d7d05d84754ec35"
+    },
+    {
+      "seed": 8423266,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "ac32621459fd03e27900f493408cb3c1ce5e8ec34d9c4a774bdb9461abfa38e8"
+    },
+    {
+      "seed": 8409185,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "323c03d7fa78af47922e0f840d91506d5fbfef7104a11596bd8c65942d432254"
+    },
+    {
+      "seed": 8407083,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "288a4320723a7f255bc2d5e4ef73d6041267bf999f93093a1294d7f12682fde3"
+    },
+    {
+      "seed": 8406066,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "58b54bc6ffde95d6d1d5c887dc09aaebcef4743e87a96fdf513deec4a1025b6a"
+    },
+    {
+      "seed": 8422989,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "9f2123572969f5824cf3f2e8168a860eb57fab044c2be252b68a6e423dc065f3"
+    },
+    {
+      "seed": 8416324,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "2f2f679db94521a129d9dd3afe4b2753d424180f6985bf574b4946497f90e525"
+    },
+    {
+      "seed": 8414020,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "f97f6847d4200b6ad8bbb3869a5245679003810bc8a380c6b328b56a9e516030"
+    },
+    {
+      "seed": 8408901,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "311156e49e6f65537e5b25b6cb47407654aa5a438ed93d23fe3ae30b67f21365"
+    },
+    {
+      "seed": 8405197,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "a473f2f06092266fe424254502621939345d96b5f076c79d1ef09edbd72439c0"
+    },
+    {
+      "seed": 8410959,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "3abdd31e8655fc7b5e61ad47095b408d5a5e76de8cd9977b7c1686a177a2f1b4"
+    },
+    {
+      "seed": 8404238,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "78519260a577a00c4c54f8e46699d2d8b35d4ea0f7cc3142f273fcd3f4d34fd5"
+    },
+    {
+      "seed": 8417757,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "5966ea734357b018c35d4d39e0928482c7c65a774ff7a4f7be3098de868aa4f4"
+    },
+    {
+      "seed": 8407115,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "e080380ecbfae315f4790af79f6c72567a0352a6faf799ce17eaa9b7e1bb5d73"
+    },
+    {
+      "seed": 8408349,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "98cce689820ce1d82943c66838c4d360477ea988ead7ca6f43e94513f5378505"
+    },
+    {
+      "seed": 8401214,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "d789364f2862f7834fabb81c9df5642b25018c0557c493be3d2edaade884e7cc"
+    },
+    {
+      "seed": 8417248,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "5601fcc39c93d316709df71f9e6d0023bddb7f8a20f7cf4bc22f8215b234db6e"
+    },
+    {
+      "seed": 8400570,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "f7d09950dc8b0617638475bfd56499d3a0a39e6eeb03080a94996130dc3b3cd5"
+    },
+    {
+      "seed": 8401954,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "c6444d45f77a114ee954505cbcf5c37f9131bc3b0b31b872c76c3d95ba61bd5b"
+    },
+    {
+      "seed": 8410608,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "2d036003adc0d47f2c2473c9554e284545b87ffe61855eabf7635565543e2e68"
+    },
+    {
+      "seed": 8413128,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "99f5b38d2bd314ac388c7ff3262090ea5eb3d37310853c8fc13f433ccd679671"
+    },
+    {
+      "seed": 8409565,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "e30ab54e2d0b1c456fa6663829b293c02b1ac197c073a6d660144f58952b1b95"
+    },
+    {
+      "seed": 8414047,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "2bb0e88e343e4275d3ed3e684d5476fba52e00663c575b13b9f874c0a911630d"
+    },
+    {
+      "seed": 8415335,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "feac24523415270ef070ac45a1d0d362df29b8e405d564676c27d80505b91615"
+    },
+    {
+      "seed": 8418833,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "0240fbc1135d52125a39750b3c3e5b69004c5dbd5d8cda0b0ce3f18b80c66a65"
+    },
+    {
+      "seed": 8401342,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "82321c86ec98d6ebf2d29feaf963ce1f48d782142e99a457f2249aae51a09fa4"
+    },
+    {
+      "seed": 8404738,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "6fafbcbb0b9f75d48a91e4ed90a1e4a1b5375ee9d50786ef3a0973850366cfa9"
+    },
+    {
+      "seed": 8421513,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "269afedb54f301afa04a58e681376352e0978fd84e0d4297019ad6758f601c2d"
+    },
+    {
+      "seed": 8423018,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "b3b475ca9783ecbe28ef9c40fe5e7ef34afc07c69ed81a5b8fee399161fe3ff7"
+    },
+    {
+      "seed": 8418460,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "962b2e3837ba81e23f61b3790f0fa70c86169080ed4fdb80ee19c553e7e8bd61"
+    },
+    {
+      "seed": 8410709,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "3b4d3fc088e5c9afffea7adf45ddefc52229eeb0e3298c9b550123a597b108c5"
+    },
+    {
+      "seed": 8405230,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "f942f29e3b62e4986244639ff7055e4d6d72e115d8506a647819d7453611d1a8"
+    },
+    {
+      "seed": 8421203,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "2d18e998e094a0dd006ba1031b5f9ea99417317131939b6a57bd52dc4c7cbed1"
+    },
+    {
+      "seed": 8408493,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "7fe14aed86d02cd1916f03510c868277857748dcedaf8a7b7a76d6024cfb1d99"
+    },
+    {
+      "seed": 8423056,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "1ba65293e80d9dde792672713f962c1ff9ab19843f795adb07dda5c80d7d258f"
+    },
+    {
+      "seed": 8418195,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "7549fb831d6343fdbcc3f5c0e1d2e68146e950c526f011d5302116acfdfa51c6"
+    },
+    {
+      "seed": 8416403,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "47bcc1649b5805236398e6381a2b39355b755f8aca45217b37672b621a985763"
+    },
+    {
+      "seed": 8417356,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "7c80ef7fc368beabc1cc6936fe41d0fc861458681ab23e150e0d562fa721af40"
+    },
+    {
+      "seed": 8402257,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "09331c05c8d482b5815121ebd833947b9cf4a9048ca83971b024fee1e2c3eddc"
+    },
+    {
+      "seed": 8404760,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "69f5a407c016845627c54c5ec32b349d63c32623d20495704f0a5651f1bed656"
+    },
+    {
+      "seed": 8405444,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "7cbaa280aaeb9ffde9d4f3ead0c5dc990e5f8840bff19b3dec2868bcece35696"
+    },
+    {
+      "seed": 8417412,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "8a47d23d0d99ff9d113e12f0790f46b56256179f9b05fd020e30502f50cf5442"
+    },
+    {
+      "seed": 8402601,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "9f78eb3f9abfe905246e99333868977a2e0f6a99bca12028364890692173bcfb"
+    },
+    {
+      "seed": 8407604,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "065c8ed7298fd6b7e9902fdfb0fffe93112f56d045e035e1c6c9680e914fd8fd"
+    },
+    {
+      "seed": 8405627,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "3e9a81ab026bb637700f565a6cf0ffb7f2a311fe81202c3376422f5c17844dfa"
+    },
+    {
+      "seed": 8413221,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "dd7bef21b06070dda961cfcca1a1aa043bd5a9b5d0d1b33c9a1d193c6c8c96a1"
+    },
+    {
+      "seed": 8402229,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "da56e2070360550d9bdb811ee17edf843c522ede9cb5b98533f952b45411bab9"
+    },
+    {
+      "seed": 8415141,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "331613781c36d87bd8c83a12926f6160491e8275de7ddbffdaf2dc95d96141c8"
+    },
+    {
+      "seed": 8402809,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "fc00c21eada774109325bb40ad8592f4b670b4ca9f8609eef2f1bca7b49e674d"
+    },
+    {
+      "seed": 8418630,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "b0f4332aea7892ed6477171871e6a9acb9b473a3b88b22943a35d8b2f9b3b2db"
+    },
+    {
+      "seed": 8421964,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "2a32389e923c85ae630f488ebc88e192659946361048daf28e4fede707346551"
+    },
+    {
+      "seed": 8413907,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "36e978c5c419e728509c9bb6d9478f6c44e2477ad88a85bb9ca4a533ffff456c"
+    },
+    {
+      "seed": 8423153,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "56f3eebb6fa628bcad02aa255e7a4f4235fe9b0dde5c90c8ce5891065e7c2e73"
+    },
+    {
+      "seed": 8401049,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "1b8fe34e08a75dfe05a7f7a3c75f95f6cc5cccc4cfcc583833e005f8fa210a75"
+    },
+    {
+      "seed": 8414624,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "739ca6a299fe6256e66e89bc10231bf1c8d121ff38f6ad159ac743a25b489ae2"
+    },
+    {
+      "seed": 8416969,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "f6e87519229d1a3a8070b02a1ce7c5747dbd7385c909be4129f0627db9924df8"
+    },
+    {
+      "seed": 8401928,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "a936a290537e42586c983cc3b35651b92c63320d622730eb7578b5dcdbc28505"
+    },
+    {
+      "seed": 8414800,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "5cb28edc66fc940c7db3d4a07c55e3d493876c380375b5dd4ad5a700639ef0aa"
+    },
+    {
+      "seed": 8416105,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "8eda1cf79b7a7b8168ed305c8fe16fd7fc5b450e62ad7c8fc6f547ac022fd61a"
+    },
+    {
+      "seed": 8402036,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "a41dc9234a429b62cad73fe3fee8ec99ff1c498145a35575ad478857560ca95f"
+    },
+    {
+      "seed": 8403723,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "a54521e901e0aecb533fe992d0c5b4853f6868eb9ff586c5379c959e3758e881"
+    },
+    {
+      "seed": 8421166,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "5d253587aa769be60c70bd3ccff8f8a1c69432b14aa61b57be3adbb40db978f1"
+    },
+    {
+      "seed": 8404502,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "c0f97346e239b9576007390acff8f2bb50a789c64879c18314585e2528bb2eba"
+    },
+    {
+      "seed": 8401971,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "d230e8f143911e585f3f38a1a1ad029ccb08a340faf0d3b2fec0c212d86eae11"
+    },
+    {
+      "seed": 8416893,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "58d9bccf34f5d3e90695be0fd99ac7f054de70b553765dd197326f6ba0f91214"
+    },
+    {
+      "seed": 8422766,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "149ba1a1f74532d08c2b0a24774c8ed88fca585b93bfe62cdb323974370aac23"
+    },
+    {
+      "seed": 8400810,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "9dac8ff53d2d61c9ba16799c9095f7124df581bae90eb18f96f674cc5675290d"
+    },
+    {
+      "seed": 8423129,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "1fc5212d2675a771a5de522b9005f18063797f4e1360538c0167858fee15e071"
+    },
+    {
+      "seed": 8404840,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "ee34c66a9f6c39ff450b9fd0cef38688720532733b53bd90f44989c8651b09e9"
+    },
+    {
+      "seed": 8405022,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "990b304e05b216f3375888e292b76d2b54eb18b3aa91ca496c56fcb1aad9b954"
+    },
+    {
+      "seed": 8400713,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "e9143b2761131d08fdecbc8b75370a9e92bee4402ad4b0174837a615736b733a"
+    },
+    {
+      "seed": 8421896,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "4a467ff3c02f914b7e647381dbc7d9ecd00500e5c7b907fe7afae03570b6f5a4"
+    },
+    {
+      "seed": 8416059,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "02f4b0b99eede2a93de49bcf20a5e3786d6bcd8d0b3f6c10201a626d732cdf9a"
+    },
+    {
+      "seed": 8416726,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "9f5d71eaa50523466ce48f4e6e70b85f2d5830937501a7ddf1c3c66204d81445"
+    },
+    {
+      "seed": 8410835,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "2b646a0cc214d2c7bb316355efeb95d901c101dfc96f462314e38a17b3385b21"
+    },
+    {
+      "seed": 8410500,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "1ecf74ee0537b9ba01a085b548c2695c591a8148b10381a86eb4c5eb35c9ee02"
+    },
+    {
+      "seed": 8400458,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "ae327ae47959393e89edb16f5ed7e9ee36a16c68979e399d9715a11e100656d5"
+    },
+    {
+      "seed": 8420720,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "295d029c533dd286251763f77d09702f5b3333cb8be3736ff15a5fc69535f80e"
+    },
+    {
+      "seed": 8404518,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "07809786143846be387975c2a65f044aef87f108be94d7a16d6b5bc8485d503d"
+    },
+    {
+      "seed": 8408739,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "cb3492f764304ac340d0045c08a4a7ea95698d6b76eab275bce9dd946207632a"
+    },
+    {
+      "seed": 8412534,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "1d227f04122f782e82322af3b196adac909b46f158af488e5df03fd67625a5a9"
+    },
+    {
+      "seed": 8421679,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "739d896c8878c978a03ca4e9e4a53a10026f59fdd82aabf068a48d90e9f0bfc6"
+    },
+    {
+      "seed": 8412572,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "35540f57b95defac22c215a49c9ee0c7841f82acabb1eec546a701a3fea73506"
+    },
+    {
+      "seed": 8414301,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "9e9f49c719e1ffb2450a568aaf78a0a5ef26e6bc743381fb021b38f49f0bdc41"
+    },
+    {
+      "seed": 8400796,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "957e6db7b1da56ccf86e3bbf3aa6db740b8a9565a701ac2065261c0c79ffa1dc"
+    },
+    {
+      "seed": 8419714,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "1fd9f20e30efb06dd5784eabb9f6e929d5454d8a8bfb3fd5de570a777c76a375"
+    },
+    {
+      "seed": 8408065,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "8322bc46c3558b27a856c9dccb5e9ecaf0fd6f7dd3caa1b38c39f61addf51239"
+    },
+    {
+      "seed": 8406443,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "key"
+      ],
+      "mission": "go to the green box",
+      "geometry": "afce12616fb7ccab320cd9b99d412805fbe3b3211154a875f62159e32cb70ed1"
+    },
+    {
+      "seed": 8418120,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "purple",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "2bacd7e90fc27f3bfcb2994cf2af4469864ca106d3393125b3123011e923c951"
+    },
+    {
+      "seed": 8404535,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "1c460a3e30792f7124eb9ca2f4984e63dafd2fda5c82688c2895f9ec2280b91f"
+    },
+    {
+      "seed": 8409992,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "65996d584c88be602481329192d5d6824583164be0d86239c1b3409c7e9ac3dc"
+    },
+    {
+      "seed": 8412091,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "019a7c10f4d433a9220a397837dee2f91e15eb66bcd174943960e857e7bb89a3"
+    },
+    {
+      "seed": 8409415,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "396131f5fe7ff090ecc892cdeb9a1809f270c6c6900c3de774cd2726c7e19988"
+    },
+    {
+      "seed": 8400135,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "red",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "e348ab7f58dd9ddc3604307c827b4c6b4625070f948d7f6400375971e093133c"
+    },
+    {
+      "seed": 8404395,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "red",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "a08ef389c3236f5b44a9dad9383e74cf99a807099f62d7063ed3ccb11fcb84cc"
+    },
+    {
+      "seed": 8419027,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "b6d0f76f73c4beef5476c6b619d6a7d40a06fa1a76b8faf525b79d1ee49c9d1f"
+    },
+    {
+      "seed": 8401338,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "ball"
+      ],
+      "mission": "go to the green box",
+      "geometry": "3cb9685b7be0c8217d89d9018afe76c9c083a5ae15ab23a22e644a7cb272801e"
+    },
+    {
+      "seed": 8411454,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "8322c4a2f4e476abf2e9ca330fb9fca5b8890448654631d6b48c3df4a9e5efbf"
+    },
+    {
+      "seed": 8402032,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "14681823f60d483092f0ccc4d33d670b418e3df8164be2a49d9df1b42ea62fdd"
+    },
+    {
+      "seed": 8422518,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "b28f5afcb1e954cea84d967b2d0123b9ff72adba85048f29fab1043b5c5bd9a0"
+    },
+    {
+      "seed": 8401959,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "c1faecc2154141fb7a3ccac527f476083aa0a44845b154e797df183a191472ff"
+    },
+    {
+      "seed": 8412467,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "72cfacdff9befd67d0e2fbf964b56b24025ddf77694b1c28334d757bac9903a9"
+    },
+    {
+      "seed": 8414501,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "8de20b79cb76159e5ecd61b617a967e23c618a0063eb19bf08e402220d9b7890"
+    },
+    {
+      "seed": 8407348,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "grey",
+        "key"
+      ],
+      "mission": "go to the red key",
+      "geometry": "fdcbffd4d383dcaf83f40c97458f5d311c651f29f8af61a9c3c8629f255ea6e5"
+    },
+    {
+      "seed": 8415517,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "purple",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "f32d92bb95f0ad584bee1272405d4455625ea906a25e941fe9d7ac59115f71a3"
+    },
+    {
+      "seed": 8414176,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "6fb9d0bde2bb14a7a8dd5e4d62586a7b008709ff34474f7cbaea1c7a4f8bdd1e"
+    },
+    {
+      "seed": 8408203,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "blue",
+        "box"
+      ],
+      "mission": "go to the red key",
+      "geometry": "eca5e7b8e45fbf1901dda7db53960393e4bfb303c9011dbd86987813d397092b"
+    },
+    {
+      "seed": 8420772,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "yellow",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "42dbe84ca95bb8e0419c7b985eff765ebb3db1e0b85300be65fa2052fb70fe28"
+    },
+    {
+      "seed": 8414232,
+      "target": [
+        "green",
+        "box"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the green box",
+      "geometry": "8c838482a6834c33376488225cc9a4e2dec2f80248cdd3f7e1c0680c4be746c9"
+    },
+    {
+      "seed": 8415686,
+      "target": [
+        "red",
+        "key"
+      ],
+      "seen_target": [
+        "green",
+        "ball"
+      ],
+      "mission": "go to the red key",
+      "geometry": "cd2174c374e5ff1e9370434a7ed97ebedc1d15702fed6acc5f07e94a5bc7e317"
+    },
+    {
+      "seed": 8418486,
+      "target": [
+        "yellow",
+        "ball"
+      ],
+      "seen_target": [
+        "grey",
+        "box"
+      ],
+      "mission": "go to the yellow ball",
+      "geometry": "dda2b9c1721986ba8112be9363893daca804cf0d335c6a962af66e2e28fcb5db"
+    }
+  ],
+  "strict_confirm": [],
+  "strict_split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+  "selection": "model-independent fixed seeds; strict-confirm matches unique D4 geometry groups outside train/val/expert-test; old OOD groups allowed only as explicitly counted repeat geometries",
+  "new_expert_calls": 0,
+  "scan": 24000,
+  "confirmation_status": "INFEASIBLE_WITH_SCAN; original strict 300 retained; no relaxed test",
+  "confirm_candidate_geometries": {
+    "green:box": 145,
+    "red:key": 137,
+    "yellow:ball": 138
+  },
+  "confirm_overlap_old_geometry": 0,
+  "confirm_new_geometry_count": 0
+}

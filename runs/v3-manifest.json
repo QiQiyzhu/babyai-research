@@ -1,0 +1,34 @@
+{
+  "code_hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evaluate.py": "64612381b8cbdf20e6b86e8fb9fba7a1b7dcf26ebd9a84c56bc9cda393c659ee",
+    "failure_cases.json": "9fcc24d9e5fcc3651d1312162ca647c496c311d269309bc27fddfe67773638d5",
+    "geometry.py": "143005533ae586e18a9afb0c53fb6c3f93997675b4278fa7ccba178cb773f65d",
+    "learn.py": "1ece3a6525f94efa2630e8afba644ce823d5b38d98523d9ac63c9370ee534eb2",
+    "local_validation.json": "276e95f3ecfdc653692828c7842de618717dd3cf8bdc2daef670bea569314f88",
+    "replay.py": "0ba8445cacdeb9081df1763a5ced672a215df88326ee1603cc60601a5de59830",
+    "runner.py": "b60571a2552d295c8b1bb169a0be48cb3d7b175accd4d6965b4b179178ae8d40",
+    "selfcheck.py": "9d493ac3936f5a130aa71a6ae584b848c40f9822e2554ade4b80cacb8d8bf1cd",
+    "smoke.py": "b5b80f0e29a4508e61f959d5bc5071c8e5a280b059f8768980d4ee5e326cc4fa"
+  },
+  "v2_code_hash": "f043909f5c8056568cd8e8ee9c0370b5b1ef2362a12a2bc7b360e009bcf34c69",
+  "data": {
+    "splits.json": "9c23be28437bc2f2e97dd9db97275a05f8f8aadae957c3d49b967e5dc2070ca5",
+    "data_manifest.json": "4b1378ca0e984cdbf8f48b6ad94e904c14a3db5ea95f2f4be1fb1e9e9828b4fd",
+    "demos_s6n3_pool4700.npz": "43c2bae6db44872cee5ee34c525516c25f5b831b8b3d8b3d840ed18376d41000",
+    "test_expert_s6n3_300.npz": "e0da63184a08049b22ff3d688eb6480615b9a00967e0a66e97f1fc3c10257a2d"
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cpu",
+    "gymnasium": "1.4.0",
+    "minigrid": "3.3.0",
+    "minigrid_path": "/root/projects/babyai-live/babyai-real-experiments/.venv-live/lib/python3.12/site-packages/minigrid/__init__.py",
+    "gymnasium_path": "/root/projects/babyai-live/babyai-real-experiments/.venv-live/lib/python3.12/site-packages/gymnasium/__init__.py",
+    "device": "cpu",
+    "expert_calls": 0
+  },
+  "prior_replay_sha256": "3a9903659242eb8df63242feded138c2ebdcf6bb5a09933640c1fad3656736e1",
+  "expert_calls_new": 0
+}

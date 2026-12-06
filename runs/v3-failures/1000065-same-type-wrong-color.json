@@ -1,0 +1,865 @@
+{
+  "case": {
+    "kind": "same-type-wrong-color",
+    "tag": "id-film-joint-f100-s0-random-std-h128",
+    "record": "runs/main-v2-curve/records/id-film-joint-f100-s0-random-std-h128.json",
+    "checkpoint_sha256": "4bbe09505c59d38730cec2b9c3f70f9bca04b49701ddfaf73d8521097f1e13d9",
+    "episode": {
+      "seed": 1000065,
+      "mission": "go to the yellow key",
+      "geometry": "5c9f89905f4ed650bd1f2297a3e06c2fe228241f520e055e4c73833eef53abac",
+      "success": false,
+      "return": 0.0,
+      "steps": 36,
+      "timed_out": true,
+      "initial_visible": true,
+      "ever_visible": true,
+      "actions": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "first_object": [
+        "purple",
+        "key"
+      ],
+      "first_candidate": null,
+      "target": [
+        "yellow",
+        "key"
+      ],
+      "subgoals_done": null,
+      "stage_steps": [],
+      "early_future_goal_facing": null,
+      "interventions": 0,
+      "last8_alternating": true,
+      "case": "standard"
+    },
+    "source_job": "4e2c54e013cd0dda7f2e41ad"
+  },
+  "trace": [
+    {
+      "position": [
+        1,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 2,
+      "greedy_action": 2,
+      "action_logits": [
+        -7.580141067504883,
+        -3.0142953395843506,
+        9.454639434814453,
+        -51.120121002197266,
+        -57.06785583496094,
+        -52.40044021606445,
+        -53.08735275268555
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false,
+      "recorded_action": 0,
+      "greedy_action": 0,
+      "action_logits": [
+        3.081768751144409,
+        2.535701036453247,
+        -8.531582832336426,
+        -12.926301002502441,
+        -13.791508674621582,
+        -12.851903915405273,
+        -12.901055335998535
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 0,
+      "front": null,
+      "target_visible": true,
+      "recorded_action": 1,
+      "greedy_action": 1,
+      "action_logits": [
+        -4.5811896324157715,
+        2.139096736907959,
+        2.021000623703003,
+        -18.374813079833984,
+        -19.506589889526367,
+        -18.691242218017578,
+        -18.896221160888672
+      ]
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "direction": 1,
+      "front": [
+        "purple",
+        "key"
+      ],
+      "target_visible": false
+    }
+  ],
+  "first_non_target_facing_step": 2,
+  "first_repeated_pose_step": 3,
+  "recorded_policy_action_match": 36,
+  "action_count": 36,
+  "verified_return": 0.0,
+  "verified_success": false,
+  "new_expert_calls": 0
+}

@@ -1,0 +1,9 @@
+{
+  "planned_jobs": 72,
+  "completed_jobs": 72,
+  "failed_jobs": [],
+  "episodes_completed": 86400,
+  "development_episodes": 43200,
+  "new_expert_calls": 0,
+  "status": "COMPLETE"
+}

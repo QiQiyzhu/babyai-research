@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE",
+  "requested": "full",
+  "stages": {
+    "smoke": {
+      "status": "PASS"
+    },
+    "replay": {
+      "status": "PASS"
+    },
+    "geometry": {
+      "status": "PASS"
+    },
+    "recovery": {
+      "status": "PASS"
+    },
+    "aux-memory": {
+      "status": "PASS"
+    }
+  },
+  "new_expert_calls": 0
+}

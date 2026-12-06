@@ -1,0 +1,213 @@
+{
+  "jobs": [
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/fusion-attention-joint-a0-m0-r0-f20-s0.json",
+      "tag": "fusion-attention-joint-a0-m0-r0-f20-s0",
+      "config": {
+        "family": "fusion",
+        "variant": "attention",
+        "aug": "joint",
+        "aux": false,
+        "memory": false,
+        "reset_memory": false,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "a7f83fe2b4f0a9b6d319bd7946ba44046f9765d0f241c0f04db95195b8522b80",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "fresh",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/fusion-concat-joint-a0-m0-r0-f20-s0.json",
+      "tag": "fusion-concat-joint-a0-m0-r0-f20-s0",
+      "config": {
+        "family": "fusion",
+        "variant": "concat",
+        "aug": "joint",
+        "aux": false,
+        "memory": false,
+        "reset_memory": false,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "89fd4fe9513e02c6938deb725035f5f08474d71a430405eadab64bbd85310f6c",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "fresh",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/fusion-film-joint-a0-m0-r0-f20-s0.json",
+      "tag": "fusion-film-joint-a0-m0-r0-f20-s0",
+      "config": {
+        "family": "fusion",
+        "variant": "film",
+        "aug": "joint",
+        "aux": false,
+        "memory": false,
+        "reset_memory": false,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "bca704dcabd3130ac7b1d8ee4bbcde22d45f6588c807eccf419d18a4ce0793cb",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "fresh",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/strict-film-joint-a0-m0-r0-f20-s0.json",
+      "tag": "strict-film-joint-a0-m0-r0-f20-s0",
+      "config": {
+        "family": "strict",
+        "variant": "film",
+        "aug": "joint",
+        "aux": false,
+        "memory": false,
+        "reset_memory": false,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "0b10486cb7d9bed9d6b464ff39525b3f36ee8fffbfeb2f81b91d11d11dde54ce",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "fresh",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/strict-film-joint-a0-m0-r0-f20-s0.json",
+      "tag": "strict-film-joint-a0-m0-r0-f20-s0",
+      "config": {
+        "family": "strict",
+        "variant": "film",
+        "aug": "joint",
+        "aux": false,
+        "memory": false,
+        "reset_memory": false,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "0b10486cb7d9bed9d6b464ff39525b3f36ee8fffbfeb2f81b91d11d11dde54ce",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "strict_old_ood",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/strict-film-joint-a1-m1-r0-f20-s0.json",
+      "tag": "strict-film-joint-a1-m1-r0-f20-s0",
+      "config": {
+        "family": "strict",
+        "variant": "film",
+        "aug": "joint",
+        "aux": true,
+        "memory": true,
+        "reset_memory": false,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "6782af002e5a037dc632178298917693f767944c3e55ed010f28cf3c89a7acc2",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "fresh",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/strict-film-joint-a1-m1-r0-f20-s0.json",
+      "tag": "strict-film-joint-a1-m1-r0-f20-s0",
+      "config": {
+        "family": "strict",
+        "variant": "film",
+        "aug": "joint",
+        "aux": true,
+        "memory": true,
+        "reset_memory": false,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "6782af002e5a037dc632178298917693f767944c3e55ed010f28cf3c89a7acc2",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "strict_old_ood",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/strict-film-joint-a1-m1-r1-f20-s0.json",
+      "tag": "strict-film-joint-a1-m1-r1-f20-s0",
+      "config": {
+        "family": "strict",
+        "variant": "film",
+        "aug": "joint",
+        "aux": true,
+        "memory": true,
+        "reset_memory": true,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "3e44ce5c87ad6d6ba5bd3637b0d69d2a682a0e0d3ece5bd3a103ef033b575d42",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "fresh",
+      "limit": 12
+    },
+    {
+      "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/eval",
+      "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/train/records/strict-film-joint-a1-m1-r1-f20-s0.json",
+      "tag": "strict-film-joint-a1-m1-r1-f20-s0",
+      "config": {
+        "family": "strict",
+        "variant": "film",
+        "aug": "joint",
+        "aux": true,
+        "memory": true,
+        "reset_memory": true,
+        "fraction": 20,
+        "seed": 0
+      },
+      "checkpoint_sha256": "3e44ce5c87ad6d6ba5bd3637b0d69d2a682a0e0d3ece5bd3a103ef033b575d42",
+      "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/smoke/cases.json",
+      "cases_sha": "2303c161c2430e82ec8eac59eda5603b308838a13440bb249090d7ac41624251",
+      "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+      "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+      "env": "s6n3",
+      "mode": "strict_old_ood",
+      "limit": 12
+    }
+  ],
+  "code_sha256": "df01e67f9245fa943241dd5a553ef682962bf7bf416ec39f93fdfe0203a115f5",
+  "model_sha256": "73f30c9efdbe402d6c6ce90950366f357d8f8e00a5f8243ad23a557e78967a3d"
+}

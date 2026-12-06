@@ -1,0 +1,65 @@
+{
+  "job": {
+    "out": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/eval",
+    "record": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/train/records/strict-film-joint-a1-m1-r1-f50-s1.json",
+    "tag": "strict-film-joint-a1-m1-r1-f50-s1",
+    "config": {
+      "family": "strict",
+      "variant": "film",
+      "aug": "joint",
+      "aux": true,
+      "memory": true,
+      "reset_memory": true,
+      "fraction": 50,
+      "seed": 1
+    },
+    "checkpoint_sha256": "3c341ad69eb17f63fbd8afb0e1563d3e7c2f1a677c0b3bbffb12fa3a82a4760b",
+    "cases": "/root/projects/babyai-live/babyai-real-experiments/runs/v4-full/cases.json",
+    "cases_sha": "4c70c56889f6b02e76bc4c576031c4868404d85ece2aefa3279158793ef6ba7d",
+    "split": "/root/projects/babyai-live/babyai-real-experiments/runs/v3-geometry-split.json",
+    "split_sha": "c12c5108ad1096a38bbb53d970331ea4e86ca3e5a6386cbefc290ec5a3ebe908",
+    "env": "s6n3",
+    "mode": "strict_old_ood",
+    "limit": 300
+  },
+  "raw_sha256": "4cf8a8fe1656f55e54f1908bcdaa71967c86ed825bd8b382180b97d36ee07521",
+  "episodes": 300,
+  "metrics": {
+    "greedy": {
+      "n": 300,
+      "success": 0.98,
+      "mean_return": 0.8844166666666666,
+      "mean_steps": 4.543333333333333,
+      "median_success_steps": 3.0,
+      "mean_interventions": 0,
+      "intervention_rate": 0.0,
+      "timeouts": 6,
+      "alternating_failures": 5,
+      "visibility": {
+        "True": {
+          "n": 183,
+          "success": 0.9890710382513661
+        },
+        "False": {
+          "n": 117,
+          "success": 0.9658119658119658
+        }
+      },
+      "mission_breakdown": {
+        "green box": {
+          "n": 100,
+          "success": 0.98
+        },
+        "red key": {
+          "n": 100,
+          "success": 0.97
+        },
+        "yellow ball": {
+          "n": 100,
+          "success": 0.99
+        }
+      }
+    }
+  },
+  "new_expert_calls": 0
+}
