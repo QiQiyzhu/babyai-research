@@ -13,3 +13,11 @@ venv/
 *.egg-info/
 .ipynb_checkpoints/
 .DS_Store
+
+# Local runtime environments and personal credentials
+.venv-live/
+.env
+.env.*
+*.pem
+*.key
+*.log.tmp

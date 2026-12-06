@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "training_records": 135,
+  "jobs": 495,
+  "episodes": 148500,
+  "groups": 165,
+  "attention_initial_observations": 720,
+  "strict_geometry_counts": [
+    672,
+    500,
+    267,
+    300
+  ],
+  "strict_confirmation": "INFEASIBLE_WITH_SCAN; original strict 300 retained; no relaxed test",
+  "new_expert_calls": 0,
+  "checkpoint_verification": "recorded hash consistency only; weights not in result archive",
+  "raw_zip_sha256": "95a1a9bf1716f22f41ff0b66cfcddf684a286c583e24c9409a71ddb3f601c1a2"
+}

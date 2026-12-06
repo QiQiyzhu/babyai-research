@@ -1,0 +1,46 @@
+{
+  "babyai-main.zip": {
+    "sha256": "542088d155d2e8d6c9142f0709cdcf36bcd938452fe5c446355b349b61da19ab",
+    "bytes": 876016
+  },
+  "babyai-main-v2.bundle": {
+    "sha256": "2a223dd818690ccf743f4a4803cff141ceb9f10b462e9d508949d12118a25153",
+    "bytes": 57371646
+  },
+  "babyai-real-experiments.zip": {
+    "sha256": "ffbf3eb2c320619988a77dc5d711d322da255f4fc6d772c2e5fe2807e1aebee4",
+    "bytes": 58366019
+  },
+  "babyai-main-v3-overlay.zip": {
+    "sha256": "cec4b17227f6f271f4a0bca1c858536aabdce5ac1f6e15de0d210301c9cbc719",
+    "bytes": 24948
+  },
+  "babyai-main-v4-overlay.zip": {
+    "sha256": "6581270147b6d92aa14f3910f7ceba12fe18b2ac1fc6603772c5a5e968df0999",
+    "bytes": 17916
+  },
+  "live-full-results.zip": {
+    "sha256": "7105fa82c4095eb3bdd70b9846f123e9f5940f77b0758d4998c6c13002bc1636",
+    "bytes": 16323452
+  },
+  "v3-followup-results.zip": {
+    "sha256": "195d69f18f9616c314e6bebbfac244f7aedd90a243addf6759d1d35fc076089b",
+    "bytes": 29667733
+  },
+  "v4-full-results.zip": {
+    "sha256": "95a1a9bf1716f22f41ff0b66cfcddf684a286c583e24c9409a71ddb3f601c1a2",
+    "bytes": 12746215
+  },
+  "BabyAI_Final_Materials.zip": {
+    "sha256": "3878ee968a907973df7232de48f80b8f19ebb2e2cc4da2a0cca21a20c222996a",
+    "bytes": 1927438
+  },
+  "BabyAI_live_analysis.zip": {
+    "sha256": "99273afd650b4a58d075d34895bd680097cd9a3e0165f460c9e26afa8a94f129",
+    "bytes": 123115
+  },
+  "BabyAI_v3_verified_review.zip": {
+    "sha256": "0d1532af487979cc48684dcfca4aa6ee6b54264ebce5d8157f4a8b8e59bf6dfc",
+    "bytes": 125985
+  }
+}

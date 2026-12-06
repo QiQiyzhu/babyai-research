@@ -3,3 +3,12 @@
 *.png binary
 *.tar.zst binary
 *.json text eol=lf
+
+# Preserve byte-exact archived experiment records and binary deliverables.
+runs/** -text
+*.pt binary
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.mp4 binary
+*.zip binary

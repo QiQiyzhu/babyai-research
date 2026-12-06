@@ -1,0 +1,215 @@
+AUDIT PASS 690 282600 114 322 Counter({'standard': 135000, 'sequence': 86400, 'pair': 14400, 'branches': 14400, 'ood': 7200, 'seen': 7200, 'fresh': 3600, 'pickup': 3600, 'pickup_then_goto': 3600, 'putnext': 3600, 'unlock': 3600})
+CORE TABLE
+variant       concat          film       
+augmentation   joint   none  joint   none
+env  fraction                            
+s6n3 20        80.78  80.22  83.78  76.89
+     35        81.67  79.33  87.56  81.56
+     50        79.89  78.00  88.44  85.44
+     65        83.56  80.22  94.89  85.89
+     100       87.78  83.11  95.78  89.22
+s6n4 20        61.56  62.78  64.33  57.89
+     50        64.00  61.67  78.11  71.67
+     100       79.00  71.67  91.11  82.33
+s7n3 20        73.33  73.33  74.22  65.78
+     50        75.11  75.89  80.33  77.67
+     100       81.89  75.89  93.78  85.33
+s7n4 20        61.11  62.11  62.44  54.67
+     35        60.89  61.78  73.56  62.78
+     50        64.56  62.44  76.33  68.44
+     65        67.22  66.00  86.11  73.67
+     100       79.22  69.11  88.33  78.22
+s8n3 20        71.11  64.11  70.00  56.11
+     50        70.78  70.44  70.89  71.00
+     100       72.00  70.00  89.67  74.33
+s8n6 20        46.67  46.00  45.11  36.78
+     35        44.56  44.89  59.22  48.67
+     50        49.00  43.22  62.22  53.00
+     65        50.00  49.00  71.78  57.89
+     100       59.78  53.33  76.78  62.78
+CORE paired augmentation delta FILM (mean, sd, CI)
+s6n3 20 [10.   15.33 -4.67] 6.89 [np.float64(-18.84), np.float64(32.62)]
+s6n3 35 [11.33  1.33  5.33] 6.0 [np.float64(-6.5), np.float64(18.5)]
+s6n3 50 [11. -4.  2.] 3.0 [np.float64(-15.75), np.float64(21.75)]
+s6n3 65 [14.    8.33  4.67] 9.0 [np.float64(-2.68), np.float64(20.68)]
+s6n3 100 [5.33 7.   7.33] 6.56 [np.float64(3.89), np.float64(9.22)]
+s6n4 20 [15.67  8.   -4.33] 6.44 [np.float64(-18.62), np.float64(31.51)]
+s6n4 50 [16.33 -4.33  7.33] 6.44 [np.float64(-19.3), np.float64(32.18)]
+s6n4 100 [ 7.33 10.33  8.67] 8.78 [np.float64(5.04), np.float64(12.51)]
+s7n3 20 [14.33 15.   -4.  ] 8.44 [np.float64(-18.34), np.float64(35.23)]
+s7n3 50 [ 5. -2.  5.] 2.67 [np.float64(-7.37), np.float64(12.71)]
+s7n3 100 [10.67  7.    7.67] 8.44 [np.float64(3.59), np.float64(13.3)]
+s7n4 20 [17.33  7.67 -1.67] 7.78 [np.float64(-15.82), np.float64(31.38)]
+s7n4 35 [13.67  5.   13.67] 10.78 [np.float64(-1.65), np.float64(23.21)]
+s7n4 50 [18.   -3.    8.67] 7.89 [np.float64(-18.25), np.float64(34.03)]
+s7n4 65 [14.33  8.67 14.33] 12.44 [np.float64(4.32), np.float64(20.57)]
+s7n4 100 [ 9.67 10.33 10.33] 10.11 [np.float64(9.15), np.float64(11.07)]
+s8n3 20 [17.33 19.67  4.67] 13.89 [np.float64(-6.16), np.float64(33.94)]
+s8n3 50 [-2.67 -3.    5.33] -0.11 [np.float64(-11.83), np.float64(11.61)]
+s8n3 100 [19.   17.67  9.33] 15.33 [np.float64(2.32), np.float64(28.35)]
+s8n6 20 [14.67  8.33  2.  ] 8.33 [np.float64(-7.4), np.float64(24.07)]
+s8n6 35 [10.    2.   19.67] 10.56 [np.float64(-11.42), np.float64(32.53)]
+s8n6 50 [21.   -2.67  9.33] 9.22 [np.float64(-20.17), np.float64(38.62)]
+s8n6 65 [21.67  5.67 14.33] 13.89 [np.float64(-6.01), np.float64(33.78)]
+s8n6 100 [14.33 12.   15.67] 14.0 [np.float64(9.39), np.float64(18.61)]
+
+ ablation
+variant augmentation sampler  identity_init  fraction  env     mode intervention     case  success_mean_pct  success_sd_pct
+   film        color  random          False        20 s6n3 standard         none standard             75.89            5.32
+   film        color  random          False        20 s7n4 standard         none standard             50.56            8.85
+   film        color  random          False        20 s8n6 standard         none standard             35.33            2.19
+   film     semantic  random          False        20 s6n3 standard         none standard             78.33            2.03
+   film     semantic  random          False        20 s7n4 standard         none standard             57.56            9.16
+   film     semantic  random          False        20 s8n6 standard         none standard             40.78            4.79
+   film        space  random          False        20 s6n3 standard         none standard             80.22            2.83
+   film        space  random          False        20 s7n4 standard         none standard             61.44            3.50
+   film        space  random          False        20 s8n6 standard         none standard             44.22            2.01
+   film         type  random          False        20 s6n3 standard         none standard             74.22            1.07
+   film         type  random          False        20 s7n4 standard         none standard             58.00            7.22
+   film         type  random          False        20 s8n6 standard         none standard             39.33            5.70
+   film        joint  random          False        20 s6n3 standard         none standard             83.78            7.68
+   film        joint  random          False        20 s6n4 standard         none standard             64.33           10.33
+   film        joint  random          False        20 s7n3 standard         none standard             74.22            8.13
+   film        joint  random          False        20 s7n4 standard         none standard             62.44            8.76
+   film        joint  random          False        20 s8n3 standard         none standard             70.00            8.35
+   film        joint  random          False        20 s8n6 standard         none standard             45.11            5.62
+   film         none  random          False        20 s6n3 standard         none standard             76.89            2.71
+   film         none  random          False        20 s6n4 standard         none standard             57.89            1.84
+   film         none  random          False        20 s7n3 standard         none standard             65.78            3.02
+   film         none  random          False        20 s7n4 standard         none standard             54.67            5.03
+   film         none  random          False        20 s8n3 standard         none standard             56.11            2.55
+   film         none  random          False        20 s8n6 standard         none standard             36.78            2.50
+
+ diverse
+variant augmentation sampler  identity_init  fraction  env     mode intervention     case  success_mean_pct  success_sd_pct
+   film        joint diverse          False        20 s6n3 standard         none standard             83.89            1.64
+   film        joint diverse          False        20 s7n4 standard         none standard             62.67            2.96
+   film        joint diverse          False        20 s8n6 standard         none standard             48.44            3.50
+   film        joint diverse          False        35 s6n3 standard         none standard             86.22            1.84
+   film        joint diverse          False        35 s7n4 standard         none standard             72.00            7.42
+   film        joint diverse          False        35 s8n6 standard         none standard             55.78            7.40
+   film         none diverse          False        20 s6n3 standard         none standard             78.33            1.20
+   film         none diverse          False        20 s7n4 standard         none standard             54.00            2.91
+   film         none diverse          False        20 s8n6 standard         none standard             38.89            3.42
+   film         none diverse          False        35 s6n3 standard         none standard             82.56            3.08
+   film         none diverse          False        35 s7n4 standard         none standard             65.33            5.49
+   film         none diverse          False        35 s8n6 standard         none standard             47.56            2.46
+
+ identity
+variant augmentation sampler  identity_init  fraction  env     mode intervention     case  success_mean_pct  success_sd_pct
+   film         none  random           True        20 s6n3 standard         none standard             77.78            2.04
+   film         none  random           True        20 s7n4 standard         none standard             59.22            4.22
+   film         none  random           True        20 s8n6 standard         none standard             44.44            4.81
+   film         none  random           True        35 s6n3 standard         none standard             81.44            1.35
+   film         none  random           True        35 s7n4 standard         none standard             61.78            4.72
+   film         none  random           True        35 s8n6 standard         none standard             46.78            3.56
+
+ ood
+variant augmentation sampler  identity_init  fraction  env mode intervention case  success_mean_pct  success_sd_pct
+ concat        joint  random          False       100 s6n3  ood         none  ood             87.33            4.51
+ concat        joint  random          False       100 s6n3 seen         none seen             87.00            3.18
+ concat         none  random          False       100 s6n3  ood         none  ood             81.56            4.03
+ concat         none  random          False       100 s6n3 seen         none seen             81.11            5.32
+   film        joint  random          False       100 s6n3  ood         none  ood             94.89            3.56
+   film        joint  random          False       100 s6n3 seen         none seen             95.67            2.85
+   film         none  random          False       100 s6n3  ood         none  ood             85.00            9.33
+   film         none  random          False       100 s6n3 seen         none seen             87.78            4.76
+ concat        joint  random          False        20 s6n3  ood         none  ood             71.56            1.68
+ concat        joint  random          False        20 s6n3 seen         none seen             71.33            2.73
+ concat         none  random          False        20 s6n3  ood         none  ood             71.56            3.66
+ concat         none  random          False        20 s6n3 seen         none seen             71.11            4.07
+   film        joint  random          False        20 s6n3  ood         none  ood             76.00            1.00
+   film        joint  random          False        20 s6n3 seen         none seen             70.33            4.48
+   film         none  random          False        20 s6n3  ood         none  ood             64.33           13.62
+   film         none  random          False        20 s6n3 seen         none seen             64.22           11.03
+
+ seq
+variant augmentation sampler  identity_init  fraction  env     mode intervention case  success_mean_pct  success_sd_pct
+ concat        joint  random          False       100 s6n3 sequence        cycle   AB             90.22            4.00
+ concat        joint  random          False       100 s6n3 sequence        cycle  ABC             84.44            6.00
+ concat        joint  random          False       100 s6n3 sequence        cycle   BA             90.00            3.71
+ concat        joint  random          False       100 s6n3 sequence         none   AB             65.89            3.60
+ concat        joint  random          False       100 s6n3 sequence         none  ABC             48.56            3.60
+ concat        joint  random          False       100 s6n3 sequence         none   BA             68.00            2.65
+ concat        joint  random          False       100 s6n3 sequence  random:0.05   AB             83.33            4.06
+ concat        joint  random          False       100 s6n3 sequence  random:0.05  ABC             80.67            4.73
+ concat        joint  random          False       100 s6n3 sequence  random:0.05   BA             81.00            3.79
+ concat        joint  random          False       100 s8n6 sequence         none   AB             24.44            2.22
+ concat        joint  random          False       100 s8n6 sequence         none  ABC             10.78            1.07
+ concat        joint  random          False       100 s8n6 sequence         none   BA             22.33            1.67
+ concat         none  random          False       100 s6n3 sequence        cycle   AB             76.11           13.96
+ concat         none  random          False       100 s6n3 sequence        cycle  ABC             62.22           19.62
+ concat         none  random          False       100 s6n3 sequence        cycle   BA             76.67           11.98
+ concat         none  random          False       100 s6n3 sequence         none   AB             54.89            8.88
+ concat         none  random          False       100 s6n3 sequence         none  ABC             33.33           12.74
+ concat         none  random          False       100 s6n3 sequence         none   BA             53.56            7.19
+ concat         none  random          False       100 s6n3 sequence  random:0.05   AB             77.56            6.68
+ concat         none  random          False       100 s6n3 sequence  random:0.05  ABC             72.00            7.21
+ concat         none  random          False       100 s6n3 sequence  random:0.05   BA             74.11            4.34
+ concat         none  random          False       100 s8n6 sequence         none   AB             18.67            3.53
+ concat         none  random          False       100 s8n6 sequence         none  ABC              6.44            2.71
+ concat         none  random          False       100 s8n6 sequence         none   BA             18.56            4.82
+   film        joint  random          False       100 s6n3 sequence        cycle   AB             97.11            1.58
+   film        joint  random          False       100 s6n3 sequence        cycle  ABC             95.00            2.65
+   film        joint  random          False       100 s6n3 sequence        cycle   BA             96.33            2.08
+   film        joint  random          False       100 s6n3 sequence         none   AB             87.00            4.84
+   film        joint  random          False       100 s6n3 sequence         none  ABC             78.78            5.85
+   film        joint  random          False       100 s6n3 sequence         none   BA             86.00            4.81
+   film        joint  random          False       100 s6n3 sequence  random:0.05   AB             94.89            2.59
+   film        joint  random          False       100 s6n3 sequence  random:0.05  ABC             93.11            2.69
+   film        joint  random          False       100 s6n3 sequence  random:0.05   BA             94.00            3.18
+   film        joint  random          False       100 s8n6 sequence         none   AB             54.67            7.22
+   film        joint  random          False       100 s8n6 sequence         none  ABC             41.89            8.07
+   film        joint  random          False       100 s8n6 sequence         none   BA             53.56            5.80
+   film         none  random          False       100 s6n3 sequence        cycle   AB             91.78            2.71
+   film         none  random          False       100 s6n3 sequence        cycle  ABC             87.22            2.27
+   film         none  random          False       100 s6n3 sequence        cycle   BA             91.56            3.15
+   film         none  random          False       100 s6n3 sequence         none   AB             72.00            7.45
+   film         none  random          False       100 s6n3 sequence         none  ABC             56.44           10.57
+   film         none  random          False       100 s6n3 sequence         none   BA             69.78            3.89
+   film         none  random          False       100 s6n3 sequence  random:0.05   AB             86.22            3.98
+   film         none  random          False       100 s6n3 sequence  random:0.05  ABC             83.00            3.93
+   film         none  random          False       100 s6n3 sequence  random:0.05   BA             86.78            2.01
+   film         none  random          False       100 s8n6 sequence         none   AB             33.00            5.51
+   film         none  random          False       100 s8n6 sequence         none  ABC             19.11            5.72
+   film         none  random          False       100 s8n6 sequence         none   BA             31.44            5.97
+
+ fresh/hybrid
+variant augmentation sampler  identity_init  fraction  env             mode intervention             case  success_mean_pct  success_sd_pct
+ concat        joint  random          False       100 s6n3            fresh         none            fresh             88.22            2.01
+ concat        joint  random          False       100 s6n3           pickup         none           pickup             94.44            1.64
+ concat        joint  random          False       100 s6n3 pickup_then_goto         none pickup_then_goto             94.67            2.03
+ concat        joint  random          False       100 s6n3          putnext         none          putnext             89.78            1.17
+ concat        joint  random          False       100 s6n3           unlock         none           unlock             71.44            3.79
+ concat         none  random          False       100 s6n3            fresh         none            fresh             83.78            4.72
+ concat         none  random          False       100 s6n3           pickup         none           pickup             88.00            8.01
+ concat         none  random          False       100 s6n3 pickup_then_goto         none pickup_then_goto             87.56            8.07
+ concat         none  random          False       100 s6n3          putnext         none          putnext             84.11            7.12
+ concat         none  random          False       100 s6n3           unlock         none           unlock             61.44            4.07
+   film        joint  random          False       100 s6n3            fresh         none            fresh             94.33            1.45
+   film        joint  random          False       100 s6n3           pickup         none           pickup             98.56            1.07
+   film        joint  random          False       100 s6n3 pickup_then_goto         none pickup_then_goto             98.67            0.88
+   film        joint  random          False       100 s6n3          putnext         none          putnext             97.11            0.77
+   film        joint  random          False       100 s6n3           unlock         none           unlock             87.22            1.35
+   film         none  random          False       100 s6n3            fresh         none            fresh             90.00            2.03
+   film         none  random          False       100 s6n3           pickup         none           pickup             96.67            0.67
+   film         none  random          False       100 s6n3 pickup_then_goto         none pickup_then_goto             96.44            0.69
+   film         none  random          False       100 s6n3          putnext         none          putnext             93.78            1.35
+   film         none  random          False       100 s6n3           unlock         none           unlock             76.89            3.02
+
+ pair
+variant augmentation sampler  identity_init  fraction  env mode intervention        case  success_mean_pct  success_sd_pct
+ concat        joint  random          False       100 s6n3 pair         none paired-both             74.56            4.17
+ concat         none  random          False       100 s6n3 pair         none paired-both             67.89            5.98
+   film        joint  random          False       100 s6n3 pair         none paired-both             92.22            1.64
+   film         none  random          False       100 s6n3 pair         none paired-both             81.00            5.51
+ concat        joint  random          False        20 s6n3 pair         none paired-both             56.33            5.21
+ concat         none  random          False        20 s6n3 pair         none paired-both             54.67            4.73
+   film        joint  random          False        20 s6n3 pair         none paired-both             56.44           11.08
+   film         none  random          False        20 s6n3 pair         none paired-both             49.11            1.02
+
+PAIR BOTH FIRST
+[('concat', 'joint', 100, 38.67), ('concat', 'none', 100, 28.11), ('film', 'joint', 100, 68.89), ('film', 'none', 100, 52.22), ('concat', 'joint', 20, 7.0), ('concat', 'none', 20, 4.67), ('film', 'joint', 20, 9.22), ('film', 'none', 20, 11.22)]
+
+BRANCHES
+[('joint', 100, 'AA', 83.22, 14.89, 1.89), ('joint', 100, 'AB', 83.22, 14.89, 1.89), ('joint', 100, 'BA', 12.56, 85.89, 1.56), ('joint', 100, 'BB', 12.67, 85.33, 2.0), ('none', 100, 'AA', 72.33, 23.0, 4.67), ('none', 100, 'AB', 70.33, 24.0, 5.67), ('none', 100, 'BA', 19.56, 76.67, 3.78), ('none', 100, 'BB', 19.44, 77.0, 3.56), ('joint', 20, 'AA', 49.78, 45.22, 5.0), ('joint', 20, 'AB', 49.44, 45.67, 4.89), ('joint', 20, 'BA', 44.22, 51.33, 4.44), ('joint', 20, 'BB', 44.56, 51.22, 4.22), ('none', 20, 'AA', 46.89, 45.0, 8.11), ('none', 20, 'AB', 46.78, 45.22, 8.0), ('none', 20, 'BA', 40.89, 51.67, 7.44), ('none', 20, 'BB', 40.11, 51.89, 8.0)]
